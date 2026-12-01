@@ -45,6 +45,10 @@ content/
     └── lecture-01/ … lecture-XX/
         ├── index.md
         └── <topic-slug>.md
+
+└── trimmed_down_math/                      (Condensed exam reference for math)
+    ├── index.md
+    └── 01-<module>.md … 13-<module>.md
 ```
 
 ### Hierarchy Rules

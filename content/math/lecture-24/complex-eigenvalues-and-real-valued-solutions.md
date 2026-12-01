@@ -44,10 +44,13 @@ $$
 
 The two real vector functions $\mathbf{x}_1(t)$ and $\mathbf{x}_2(t)$ are linearly independent over $\mathbb{R}$. They span the same 2-dimensional solution subspace as the complex pair $\{e^{\lambda t}\mathbf{v}, e^{\overline{\lambda}t}\overline{\mathbf{v}}\}$.
 
-The general real solution corresponding to this complex conjugate eigenvalue pair is:
+The general real solution corresponding to this complex conjugate eigenvalue pair $\lambda = \alpha \pm i\beta$ with eigenvector $\mathbf{v} = \mathbf{u} + i\mathbf{w}$ is:
 
 $$
-\mathbf{x}(t) = c_1 \mathbf{x}_1(t) + c_2 \mathbf{x}_2(t), \quad c_1, c_2 \in \mathbb{R}
+\begin{aligned}
+\mathbf{x}(t) &= c_1 \mathbf{x}_1(t) + c_2 \mathbf{x}_2(t) \\
+&= c_1 e^{\alpha t}\big(\cos(\beta t)\mathbf{u} - \sin(\beta t)\mathbf{w}\big) + c_2 e^{\alpha t}\big(\sin(\beta t)\mathbf{u} + \cos(\beta t)\mathbf{w}\big), \quad c_1, c_2 \in \mathbb{R}
+\end{aligned}
 $$
 
 ## Dynamical Classification in the Phase Plane

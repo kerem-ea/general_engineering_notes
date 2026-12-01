@@ -32,8 +32,10 @@ tags:
 - [[math/lecture-22/index|Lecture 22]]
 - [[math/lecture-23/index|Lecture 23]]
 - [[math/lecture-24/index|Lecture 24]]
+- [[math/lecture-25/index|Lecture 25]]
 
 ## Appendices
 
 - [[math/appendix/index|Appendices]]
+- [[math/appendix/unit-circle|The Unit Circle]]
 - [[math/appendix/differentiation-and-integration-rules|Differentiation and Integration Rules]]

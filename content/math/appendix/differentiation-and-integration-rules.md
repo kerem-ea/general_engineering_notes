@@ -52,7 +52,7 @@ Here $a, c \in \mathbb{R}$ denote constants (with $a > 0$ for $a^t$ and $a \neq 
 | $e^{kt}$ | $k e^{kt}$ | $k \in \mathbb{C}$, all $t \in \mathbb{R}$ (Lemma 13.1.3) |
 | $a^t$ | $\ln(a)\,a^t$ | $a > 0$, all $t \in \mathbb{R}$ |
 | $\ln(t)$ | $\dfrac{1}{t}$ | $t > 0$ |
-| $\ln|t|$ | $\dfrac{1}{t}$ | $t \neq 0$ |
+| $\ln\lvert t\rvert$ | $\dfrac{1}{t}$ | $t \neq 0$ |
 | $\log_a(t)$ | $\dfrac{1}{t \ln(a)}$ | $t > 0,\ a > 0,\ a \neq 1$ |
 | $\sin(t)$ | $\cos(t)$ | All $t \in \mathbb{R}$ |
 | $\cos(t)$ | $-\sin(t)$ | All $t \in \mathbb{R}$ |
@@ -89,7 +89,7 @@ In all formulas below, $C \in \mathbb{R}$ denotes an arbitrary integration const
 | $0$ | $C$ | All $t \in \mathbb{R}$ |
 | $a$ | $at + C$ | $a \in \mathbb{R}$ |
 | $t^n$ | $\dfrac{t^{n+1}}{n+1} + C$ | $n \neq -1$ |
-| $\dfrac{1}{t}$ | $\ln\|t\| + C$ | $t \neq 0$ |
+| $\dfrac{1}{t}$ | $\ln\lvert t\rvert + C$ | $t \neq 0$ |
 | $\dfrac{1}{\sqrt{t}}$ | $2\sqrt{t} + C$ | $t > 0$ |
 | $e^t$ | $e^t + C$ | All $t \in \mathbb{R}$ |
 | $e^{kt}$ | $\dfrac{1}{k}e^{kt} + C$ | $k \in \mathbb{C} \setminus \{0\}$ |
@@ -101,13 +101,13 @@ In all formulas below, $C \in \mathbb{R}$ denotes an arbitrary integration const
 | $\cos(kt)$ | $\dfrac{1}{k}\sin(kt) + C$ | $k \neq 0$ |
 | $\dfrac{1}{\cos^2(t)} = \sec^2(t)$ | $\tan(t) + C$ | $\cos(t) \neq 0$ |
 | $\dfrac{1}{\sin^2(t)} = \csc^2(t)$ | $-\cot(t) + C$ | $\sin(t) \neq 0$ |
-| $\tan(t)$ | $-\ln\|\cos(t)\| + C$ | $\cos(t) \neq 0$ |
-| $\cot(t)$ | $\ln\|\sin(t)\| + C$ | $\sin(t) \neq 0$ |
+| $\tan(t)$ | $-\ln\lvert\cos(t)\rvert + C$ | $\cos(t) \neq 0$ |
+| $\cot(t)$ | $\ln\lvert\sin(t)\rvert + C$ | $\sin(t) \neq 0$ |
 | $\dfrac{1}{1 + t^2}$ | $\arctan(t) + C$ | All $t \in \mathbb{R}$ |
 | $\dfrac{1}{a^2 + t^2}$ | $\dfrac{1}{a}\arctan\!\left(\dfrac{t}{a}\right) + C$ | $a \neq 0$ |
-| $\dfrac{1}{\sqrt{1 - t^2}}$ | $\arcsin(t) + C$ | $\|t\| < 1$ |
-| $\dfrac{1}{\sqrt{a^2 - t^2}}$ | $\arcsin\!\left(\dfrac{t}{a}\right) + C$ | $a > 0,\ \|t\| < a$ |
-| $\dfrac{1}{t^2 - a^2}$ | $\dfrac{1}{2a}\ln\left\|\dfrac{t - a}{t + a}\right\| + C$ | $a \neq 0,\ t \neq \pm a$ |
+| $\dfrac{1}{\sqrt{1 - t^2}}$ | $\arcsin(t) + C$ | $\lvert t\rvert < 1$ |
+| $\dfrac{1}{\sqrt{a^2 - t^2}}$ | $\arcsin\!\left(\dfrac{t}{a}\right) + C$ | $a > 0,\ \lvert t\rvert < a$ |
+| $\dfrac{1}{t^2 - a^2}$ | $\dfrac{1}{2a}\ln\left\lvert\dfrac{t - a}{t + a}\right\rvert + C$ | $a \neq 0,\ t \neq \pm a$ |
 | $\sinh(t)$ | $\cosh(t) + C$ | All $t \in \mathbb{R}$ |
 | $\cosh(t)$ | $\sinh(t) + C$ | All $t \in \mathbb{R}$ |
 
