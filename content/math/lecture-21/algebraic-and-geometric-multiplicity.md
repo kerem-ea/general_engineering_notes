@@ -10,11 +10,11 @@ tags:
 
 Every eigenvalue $\lambda$ of a square matrix $A \in \mathbb{F}^{n \times n}$ has two multiplicities: algebraic (root multiplicity) and geometric (eigenspace dimension).
 
-## Definitions
+## Definitions (Definition 12.2.1, page 229)
 
 ### 1. Algebraic Multiplicity ($\mathrm{am}(\lambda)$)
 
-The multiplicity of $\lambda$ as a root of the characteristic polynomial $p_A(Z) = \det(A - Z I_n)$:
+By Definition 12.2.1, the multiplicity of $\lambda$ as a root of the characteristic polynomial $p_A(Z) = \det(A - Z I_n)$:
 
 $$
 p_A(Z) = (Z - \lambda)^{\mathrm{am}(\lambda)} q(Z), \quad q(\lambda) \neq 0
@@ -24,15 +24,15 @@ Sum of algebraic multiplicities satisfies $\sum_{i=1}^r \mathrm{am}(\lambda_i) \
 
 ### 2. Geometric Multiplicity ($\mathrm{gm}(\lambda)$)
 
-The dimension of the [[eigenspaces|Eigenspace]] $E_\lambda = \ker(A - \lambda I_n)$:
+By Definition 12.2.1, the dimension of the [[eigenspaces|Eigenspace]] $E_\lambda = \ker(A - \lambda I_n)$:
 
 $$
 \mathrm{gm}(\lambda) = \dim E_\lambda = n - \operatorname{rank}(A - \lambda I_n)
 $$
 
-## The Fundamental Inequality
+## The Fundamental Inequality (Theorem 12.2.4, page 229)
 
-For any eigenvalue $\lambda \in \mathbb{F}$:
+By Theorem 12.2.4, for any eigenvalue $\lambda \in \mathbb{F}$:
 
 $$
 1 \le \mathrm{gm}(\lambda) \le \mathrm{am}(\lambda) \le n

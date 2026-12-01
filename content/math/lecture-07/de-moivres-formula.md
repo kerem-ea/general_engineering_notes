@@ -6,11 +6,11 @@ tags:
 
 # De Moivre's Formula
 
-(book section 4.6, pages 68-71)
+(book section 4.5, pages 65-66, Theorem 4.5.1)
 
-## Statement
+## Statement (Theorem 4.5.1, pages 65-66)
 
-For all $n \in \mathbb{Z}$ and $t \in \mathbb{R}$:
+By Theorem 4.5.1, for all $n \in \mathbb{Z}$ and $t \in \mathbb{R}$:
 
 $$
 (\cos t + i\sin t)^n = \cos(nt) + i\sin(nt)
@@ -18,7 +18,7 @@ $$
 
 ### Derivation
 
-Applying the complex exponential power law $(e^z)^n = e^{nz}$ with [[eulers-formula|Euler's formula]]:
+Applying the complex exponential power law $(e^z)^n = e^{nz}$ (Theorem 4.4.2, page 64) with [[eulers-formula|Euler's formula]] (Equation (4.7)):
 
 $$
 (\cos t + i\sin t)^n = (e^{it})^n = e^{int} = \cos(nt) + i\sin(nt)

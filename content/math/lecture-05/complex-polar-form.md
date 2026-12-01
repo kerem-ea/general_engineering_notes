@@ -16,13 +16,13 @@ Using the right triangle formed by $z$ in the [[complex-plane|complex plane]]:
 
 ![[complex_plane_triangle.png]]
 
-The real and imaginary parts are recovered from the polar coordinates $(r, \alpha)$ via:
+The real and imaginary parts are recovered from the polar coordinates $(r, \alpha)$ via Equation (4.4) (Theorem 4.3.1, page 60):
 
 $$
 \operatorname{Re}(z) = |z|\cos(\arg(z)) \qquad \text{and} \qquad \operatorname{Im}(z) = |z|\sin(\arg(z))
 $$
 
-This gives the **polar form**:
+This gives the **polar form** (Equation (4.5), page 60, and Definition 4.6.1, page 67 using $e^{i\arg z}$):
 
 $$
 z = |z|\left(\cos(\arg(z)) + i\sin(\arg(z))\right)
@@ -36,9 +36,9 @@ $$
 
 (For background on the trigonometric definitions, see [[math/lecture-06/cosine-function|Cosine Function]] and [[math/lecture-06/sine-function|Sine Function]]).
 
-## Principal Argument Formula
+## Principal Argument Formula (Theorem 4.3.1, page 60)
 
-The [[complex-plane|principal argument]] $\operatorname{Arg}(z) \in (-\pi, \pi]$ for $z = a + bi$ is computed using the [[math/lecture-06/tangent-function|arctangent function]]:
+By Theorem 4.3.1 and Equation (4.6) (page 60), the [[complex-plane|principal argument]] $\operatorname{Arg}(z) \in (-\pi, \pi]$ for $z = a + bi$ is computed using the [[math/lecture-06/tangent-function|arctangent function]]:
 
 $$
 \operatorname{Arg}(z) =

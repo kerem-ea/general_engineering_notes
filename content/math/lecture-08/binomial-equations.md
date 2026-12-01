@@ -16,11 +16,11 @@ $$
 z^n = w, \quad n \in \mathbb{N}, \; w \in \mathbb{C} \setminus \{0\}
 $$
 
-## General Root Formula
+## General Root Formula (Theorem 5.4.1, page 80)
 
-Write $w \in \mathbb{C} \setminus \{0\}$ in polar form: $w = |w| e^{i\alpha}$ where $\alpha = \operatorname{Arg}(w) \in (-\pi, \pi]$.
+Write $w \in \mathbb{C} \setminus \{0\}$ in polar form (Definition 4.6.1): $w = |w| e^{i\alpha}$ where $\alpha = \operatorname{Arg}(w) \in (-\pi, \pi]$.
 
-The equation $z^n = w$ has exactly $n$ distinct solutions:
+By Theorem 5.4.1, the equation $z^n = w$ has exactly $n$ distinct solutions:
 
 $$
 z_p = \sqrt[n]{|w|} \exp\left(i\left(\frac{\alpha + 2\pi p}{n}\right)\right), \quad p \in \{0, 1, \dots, n - 1\}

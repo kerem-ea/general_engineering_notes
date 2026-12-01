@@ -10,9 +10,9 @@ tags:
 
 Let $V$ be a vector space over field $\mathbb{F}$ ($\mathbb{R}$ or $\mathbb{C}$), and $L: V \to V$ a linear operator. For $V = \mathbb{F}^n$, $L$ is represented by a square matrix $A \in \mathbb{F}^{n \times n}$.
 
-## Core Definitions
+## Core Definitions (Definitions 12.1.1 and 12.1.2, pages 219-220)
 
-A non-zero vector $v \in V$ is an **eigenvector** of $L$ if:
+By Definition 12.1.1 (page 219), a non-zero vector $v \in V$ is an **eigenvector** of $L$ if:
 
 $$
 L(v) = \lambda v \quad (v \neq \mathbf{0})
@@ -20,7 +20,7 @@ $$
 
 - $\lambda \in \mathbb{F}$: the **eigenvalue** corresponding to $v$.
 - $v = \mathbf{0}$ is **never** an eigenvector; however, $\lambda = 0$ is a valid eigenvalue ($v \in \ker(L)$).
-- For an $n \times n$ matrix $A$:
+- For an $n \times n$ matrix $A$ (Definition 12.1.2, page 220):
 
 $$
 A v = \lambda v \iff (A - \lambda I_n) v = \mathbf{0} \quad (v \neq \mathbf{0})
@@ -31,15 +31,15 @@ $$
 An eigenvector defines a 1D invariant line through the origin. $L$ scales vectors along this line by factor $\lambda$ without rotating them off the line:
 - $\lambda > 1$: stretching; $0 < \lambda < 1$: contraction; $\lambda < 0$: direction reversal; $\lambda = 0$: collapse to origin.
 
-## Characteristic Polynomial and Equation
+## Characteristic Polynomial and Equation (Theorem 12.1.1 and Definition 12.1.3, pages 222, 225)
 
-Non-trivial solutions $v \neq \mathbf{0}$ exist if and only if $(A - \lambda I_n)$ is non-invertible:
+By Theorem 12.1.1, non-trivial solutions $v \neq \mathbf{0}$ exist if and only if $(A - \lambda I_n)$ is non-invertible:
 
 $$
 \det(A - \lambda I_n) = 0
 $$
 
-The **characteristic polynomial** of $A \in \mathbb{F}^{n \times n}$ is:
+By Definition 12.1.3, the **characteristic polynomial** of $A \in \mathbb{F}^{n \times n}$ is:
 
 $$
 p_A(Z) = \det(A - Z I_n)
@@ -56,17 +56,17 @@ $$
 \sum_{i=1}^n \lambda_i = \operatorname{tr}(A), \quad \prod_{i=1}^n \lambda_i = \det(A)
 $$
 
-## Basis Invariance
+## Basis Invariance (Theorem 12.1.2, Theorem 12.1.4, and Corollary 12.1.5, pages 223-225)
 
 *(For change-of-basis matrices, see [[identity-map-and-change-of-basis|Change of Basis]].)*
 
-For any two bases $\beta, \beta'$ related by similarity matrix $P$:
+For any two bases $\beta, \gamma$ related by similarity matrix $P = {}_\beta[\mathrm{id}_V]_\gamma$ (Lemma 12.1.3, Theorem 12.1.4, and Corollary 12.1.5):
 
 $$
-\det\left(P A P^{-1} - Z I_n\right) = \det(A - Z I_n) \implies p_L(Z) = \det({}_\beta[L]_\beta - Z I_n)
+\det\left(P^{-1} A P - Z I_n\right) = \det(A - Z I_n) \implies p_L(Z) = \det({}_\beta[L]_\beta - Z I_n)
 $$
 
-The characteristic polynomial, eigenvalues, trace, and determinant are intrinsic invariants of the linear operator $L$.
+By Theorem 12.1.2, Theorem 12.1.4, and Corollary 12.1.5, the characteristic polynomial, eigenvalues, trace, and determinant are intrinsic invariants of the linear operator $L$.
 
 ## Spectral Properties
 

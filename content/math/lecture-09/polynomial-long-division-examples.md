@@ -8,9 +8,9 @@ tags:
 
 (book section 5.5, pages 84-87)
 
-## Example 1: Division with Zero Remainder
+## Example 1: Division with Zero Remainder (Example 5.5.1(a), Equation (5.4), pages 83-84)
 
-Divide $p(Z) = 2Z^2 + 3Z - 9$ by $d(Z) = Z + 3$:
+By Example 5.5.1(a) (and Equation (5.4)), divide $p(Z) = 2Z^2 + 3Z - 9$ by $d(Z) = Z + 3$:
 
 ### Long Division Tableau
 
@@ -42,9 +42,9 @@ $$
 2Z^2 + 3Z - 9 = (Z + 3)(2Z - 3) + 0
 $$
 
-The remainder is $r(Z) = 0$, so $(Z + 3) \mid (2Z^2 + 3Z - 9)$ and $\lambda = -3$ is a root.
+The remainder is $r(Z) = 0$, so $(Z + 3) \mid (2Z^2 + 3Z - 9)$ and $\lambda = -3$ is a root (Lemma 5.5.1).
 
-## Example 2: Division with Non-Zero Remainder
+## Example 2: Division with Non-Zero Remainder (Example 5.5.1(b), pages 84-85)
 
 Divide $p(Z) = 3Z^3 + 2Z + 1$ by $d(Z) = Z + 4$:
 

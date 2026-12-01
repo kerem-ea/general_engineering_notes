@@ -16,9 +16,9 @@ $$
 \mathbb{Z}_{\geq b} = \{ n \in \mathbb{Z} \mid n \geq b \}
 $$
 
-## Generalized Induction Principle
+## Generalized Induction Principle (Theorem 3.5.1, page 49)
 
-Let $b \in \mathbb{Z}$ and let $P(n)$ be a predicate defined for all $n \in \mathbb{Z}_{\geq b}$.
+By Theorem 3.5.1, let $b \in \mathbb{Z}$ and let $P(n)$ be a predicate defined for all $n \in \mathbb{Z}_{\geq b}$.
 
 If:
 1. **Base case:** $P(b)$ is true
@@ -37,7 +37,7 @@ Define the predicate $Q(k) = P(k + b - 1)$ for $k \in \mathbb{N}$:
 - For $k = 1$: $Q(1) = P(1 + b - 1) = P(b)$
 - For $k \geq 2$: $Q(k - 1) \implies Q(k) \iff P(k + b - 2) \implies P(k + b - 1)$
 
-By the standard induction principle on $\mathbb{N}$:
+By Corollary 3.4.2 (the standard induction principle on $\mathbb{N}$):
 
 $$
 \forall k \in \mathbb{N}: Q(k) \iff \forall n \in \mathbb{Z}_{\geq b}: P(n)

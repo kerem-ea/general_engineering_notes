@@ -10,9 +10,9 @@ tags:
 
 A vector space abstracts linear combinations of vectors, generalizing column vectors $F^n$ to matrices, polynomials, and function spaces (see [[math/lecture-13/vectors|Vectors]]).
 
-## Vector Space Axioms
+## Vector Space Axioms (Definition 10.1.1, page 173)
 
-A **vector space** over a field $F$ is a set $V$ equipped with:
+By Definition 10.1.1, a **vector space** over a field $F$ is a set $V$ equipped with:
 - **Vector addition:** $+: V \times V \to V$, mapping $(\mathbf{u}, \mathbf{v}) \mapsto \mathbf{u} + \mathbf{v}$
 - **Scalar multiplication:** $\cdot: F \times V \to V$, mapping $(c, \mathbf{u}) \mapsto c\mathbf{u}$
 
@@ -31,9 +31,9 @@ satisfying eight axioms for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and $
 
 Vectors over $F = \mathbb{R}$ form a **real vector space**; vectors over $F = \mathbb{C}$ form a **complex vector space**.
 
-## Fundamental Properties
+## Fundamental Properties (Lemma 10.1.1, Equations (10.1) and (10.2), page 175)
 
-The following properties follow directly from the eight axioms:
+By Lemma 10.1.1, the following properties follow directly from the eight axioms:
 
 $$0 \cdot \mathbf{u} = \mathbf{0} \quad \forall\ \mathbf{u} \in V$$
 $$(-1) \cdot \mathbf{u} = -\mathbf{u} \quad \forall\ \mathbf{u} \in V$$

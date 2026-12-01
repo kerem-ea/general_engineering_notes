@@ -6,7 +6,7 @@ tags:
 
 # Towers of Hanoi
 
-(book section 3.3, pages 41-43)
+(book section 3.3, pages 41-44)
 
 ## Problem Specification
 
@@ -42,9 +42,9 @@ $$
 \end{cases}
 $$
 
-## Minimal Move Recurrence
+## Minimal Move Recurrence (Equation (3.8), page 44)
 
-Let $T(n)$ denote the minimal number of moves required for $n$ discs:
+Let $T(n)$ denote the minimal number of moves required for $n$ discs (Equation (3.8)):
 
 $$
 T(n) =

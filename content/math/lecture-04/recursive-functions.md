@@ -16,7 +16,7 @@ A recursive definition always requires:
 1. A **base case**: a direct value at the smallest input, with no self-reference.
 2. A **recursive case**: a rule expressing $f(n)$ in terms of $f$ at smaller values.
 
-## Example: Factorial
+## Example: Factorial (Example 3.1.1, Equation (3.1))
 
 The **factorial function** $\text{fac} : \mathbb{N} \to \mathbb{N}$ maps $n \in \mathbb{N}$ (see [[math/lecture-03/number-sets|Number Sets]]) to the product of the first $n$ positive integers:
 
@@ -30,7 +30,7 @@ $$
 \text{fac}(1) = 1, \quad \text{fac}(2) = 2, \quad \text{fac}(3) = 6, \quad \text{fac}(4) = 24
 $$
 
-Since $\text{fac}(5) = \text{fac}(4) \cdot 5 = 24 \cdot 5 = 120$, the function satisfies the **recursive definition**:
+Since $\text{fac}(5) = \text{fac}(4) \cdot 5 = 24 \cdot 5 = 120$, the function satisfies the **recursive definition** (Equation (3.1), page 39):
 
 $$
 \text{fac}(n) =

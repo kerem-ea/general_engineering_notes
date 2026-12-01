@@ -12,9 +12,9 @@ The complex numbers use their own specific [[complex-arithmetic|arithmetic]].
 
 The complex numbers can be represented graphically on the [[complex-plane|complex plane]] and converted to [[complex-polar-form|polar form]].
 
-## Definition
+## Definition (Definition 4.1.1, page 52)
 
-The [[math/lecture-03/sets|set]] $\mathbb{C}$ of complex numbers is defined as:
+The [[math/lecture-03/sets|set]] $\mathbb{C}$ of complex numbers is defined by Definition 4.1.1 as:
 
 $$
 \mathbb{C} = \{a + bi \mid a, b \in \mathbb{R}\}

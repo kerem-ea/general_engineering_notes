@@ -12,13 +12,13 @@ tags:
 
 In the RREF of $A$: columns with a pivot give **pivot variables**; the other columns give **free variables** ($n - \rho$ of them).
 
-## Homogeneous System
+## Homogeneous System (Theorem 6.4.4, pages 114-115)
 
-1. Row-reduce $A$ to RREF.
+1. Row-reduce $A$ to RREF (Theorem 6.3.1).
 2. Solve each pivot variable in terms of the free variables.
 3. Set each free variable equal to a parameter $t_i$ and split into one vector per parameter.
 
-Result (the **general solution**):
+Result (the **general solution**, Theorem 6.4.4):
 
 $$
 t_1 \mathbf{v}_1 + \dots + t_{n-\rho} \mathbf{v}_{n-\rho}, \qquad t_i \in F
@@ -36,7 +36,7 @@ x_1 = -2x_2 - 3x_4, \quad x_3 = -4x_4
 t_1 \begin{pmatrix} -2 \\ 1 \\ 0 \\ 0 \end{pmatrix} + t_2 \begin{pmatrix} -3 \\ 0 \\ -4 \\ 1 \end{pmatrix}, \quad t_1, t_2 \in \mathbb{R}
 $$
 
-## Inhomogeneous System
+## Inhomogeneous System (Theorem 6.1.2, page 96)
 
 $$
 \text{general solution} = \text{particular solution} + \text{general solution of the homogeneous system}
@@ -45,10 +45,10 @@ $$
 ### Procedure
 
 1. Row-reduce $[A \mid b]$ to RREF.
-2. If a row $0 \cdots 0 \mid c$ with $c \neq 0$ appears (i.e. $\rho(A) \neq \rho([A \mid b])$): **no solution**, stop.
-3. Particular solution: free variables $= 0$, pivot variables $=$ last-column entries.
-4. Homogeneous part: parameters for the free variables, as above.
-5. Add them.
+2. If a row $0 \cdots 0 \mid c$ with $c \neq 0$ appears (i.e. $\rho(A) \neq \rho([A \mid b])$): **no solution**, stop (Theorem 6.4.1 / Corollary 6.4.3).
+3. Particular solution (Theorem 6.4.2): free variables $= 0$, pivot variables $=$ last-column entries.
+4. Homogeneous part (Theorem 6.4.4): parameters for the free variables, as above.
+5. Add them (Theorem 6.1.2).
 
 ### Example
 

@@ -47,7 +47,7 @@ $$
 h: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}, \quad h(x) = \tan(x)
 $$
 
-On this interval, the function is [[math/lecture-03/monotone-functions|strictly increasing]] and surjective onto $\mathbb{R}$, making it bijective. Its inverse is the **arctangent function**:
+On this interval, the function is [[math/lecture-03/monotone-functions|strictly increasing]] (hence injective by Lemma 2.3.1) and surjective onto $\mathbb{R}$, making it bijective. By Lemma 2.2.2, its inverse function (Definition 2.2.1) is the **arctangent function**:
 
 $$
 \arctan: \mathbb{R} \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)

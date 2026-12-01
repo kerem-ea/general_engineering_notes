@@ -6,13 +6,13 @@ tags:
 
 # Linear Maps and Linearity Requirements
 
-(book section 11.1, pages 197-203)
+(book section 11.0 and 11.1, pages 196-203)
 
 A linear map (or linear transformation) is a structure-preserving function between two vector spaces over the same underlying scalar field $\mathbb{F}$. While vector spaces define geometric and algebraic containers, linear maps establish allowable operations and connections between them.
 
-## Linearity Axioms
+## Linearity Axioms (Definition 11.0.1, page 196)
 
-Let $V_1$ and $V_2$ be vector spaces over a field $\mathbb{F}$. A function $L: V_1 \to V_2$ is a **linear map** if and only if it satisfies two conditions for all vectors $u, v \in V_1$ and every scalar $c \in \mathbb{F}$:
+By Definition 11.0.1, let $V_1$ and $V_2$ be vector spaces over a field $\mathbb{F}$. A function $L: V_1 \to V_2$ is a **linear map** if and only if it satisfies two conditions for all vectors $u, v \in V_1$ and every scalar $c \in \mathbb{F}$:
 
 1. **Additivity:**
    $$L(u + v) = L(u) + L(v)$$
@@ -32,9 +32,9 @@ By induction, for any finite linear combination:
 
 $$L\left(\sum_{i=1}^k c_i u_i\right) = \sum_{i=1}^k c_i L(u_i)$$
 
-## Fundamental Structural Consequences
+## Fundamental Structural Consequences (Equations (11.1) and (11.2), page 196)
 
-Every linear map $L: V_1 \to V_2$ inherently satisfies:
+Every linear map $L: V_1 \to V_2$ inherently satisfies Equations (11.1) and (11.2):
 
 1. **Preservation of the Zero Vector:**
    Choosing scalar $c = 0$:

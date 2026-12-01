@@ -6,11 +6,11 @@ tags:
 
 # Fibonacci Numbers
 
-(book section 3.1, pages 37-39)
+(book section 3.1, pages 39-40)
 
-## Recursive definition
+## Recursive definition (Equation (3.3))
 
-The **Fibonacci numbers** are the values of a [[math/lecture-03/functions|function]] $F : \mathbb{N} \to \mathbb{N}$ defined [[recursive-functions|recursively]] by:
+The **Fibonacci numbers** (Example 3.1.2, page 39) are the values of a [[math/lecture-03/functions|function]] $F : \mathbb{N} \to \mathbb{N}$ defined [[recursive-functions|recursively]] by Equation (3.3):
 
 $$
 F(n) =
@@ -44,9 +44,9 @@ $$
 F_1 = 1, \quad F_2 = 1, \quad F_3 = 2, \quad F_4 = 3, \quad \ldots
 $$
 
-## Closed-form formula
+## Closed-form formula (Equation (3.4))
 
-Despite being defined recursively, the Fibonacci numbers have a closed-form expression (Binet's formula):
+Despite being defined recursively, the Fibonacci numbers have a closed-form expression (Binet's formula, Equation (3.4), page 40):
 
 $$
 F_n = \frac{1}{\sqrt{5}} \left(\frac{1+\sqrt{5}}{2}\right)^n - \frac{1}{\sqrt{5}} \left(\frac{1-\sqrt{5}}{2}\right)^n

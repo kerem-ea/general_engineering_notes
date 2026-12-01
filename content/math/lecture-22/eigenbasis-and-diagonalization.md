@@ -12,9 +12,9 @@ Diagonalization represents a linear operator or square matrix in a coordinate ba
 
 *(For coordinate transformations and change-of-basis matrices, see [[change-of-basis-matrices|Change-of-Basis Matrices]] and [[identity-map-and-change-of-basis|Identity Map and Change of Basis]].)*
 
-## The Eigenbasis
+## The Eigenbasis (Lemma 12.3.2, page 231)
 
-An ordered basis $\beta = (v_1, v_2, \dots, v_n)$ of $V$ is an **eigenbasis** for a linear operator $L: V \to V$ if every basis vector is an eigenvector of $L$:
+An ordered basis $\beta = (v_1, v_2, \dots, v_n)$ of $V$ is an **eigenbasis** for a linear operator $L: V \to V$ if every basis vector is an eigenvector of $L$. By Lemma 12.3.2, an ordered eigenbasis exists if and only if $p_L(Z)$ splits over $\mathbb{F}$ and $\mathrm{am}(\lambda_i) = \mathrm{gm}(\lambda_i)$ for every eigenvalue:
 
 $$
 L(v_j) = \lambda_j v_j \quad (j = 1, \dots, n)
@@ -31,9 +31,9 @@ $$
 \end{bmatrix}
 $$
 
-## Matrix Diagonalization
+## Matrix Diagonalization (Definition 12.3.1 and Corollary 12.3.4, pages 230, 233)
 
-A matrix $A \in \mathbb{F}^{n \times n}$ is **diagonalizable** over $\mathbb{F}$ if it is similar to a diagonal matrix $D$:
+By Definition 12.3.1, a matrix $A \in \mathbb{F}^{n \times n}$ is **diagonalizable** over $\mathbb{F}$ if it is similar to a diagonal matrix $D$ (equivalently $P^{-1} A P = D$ with $P = [v_1 \;\dots\; v_n]$):
 
 $$
 P^{-1} A P = D \iff A = P D P^{-1}
@@ -51,9 +51,9 @@ Given $n$ linearly independent eigenvectors $v_1, \dots, v_n$ with corresponding
 3. **Verification:**
    $$A P = \begin{bmatrix} A v_1 & \dots & A v_n \end{bmatrix} = \begin{bmatrix} \lambda_1 v_1 & \dots & \lambda_n v_n \end{bmatrix} = P D \implies P^{-1} A P = D$$
 
-## Matrix Powers and Analytic Functions
+## Matrix Powers and Analytic Functions (Lemma 12.4.2, page 235)
 
-Diagonalization decouples matrix powers into scalar exponentiation:
+By Lemma 12.4.2, diagonalization decouples matrix powers into scalar exponentiation:
 
 $$
 A^k = \left(P D P^{-1}\right)^k = P D^k P^{-1}

@@ -6,11 +6,11 @@ tags:
 
 # The Complex Exponential Function
 
-(book section 4.4, pages 63-65)
+(book section 4.4 and 4.6, pages 63-65, 68)
 
-## Definition and Components
+## Definition and Components (Definition 4.4.1 and Equation (4.10))
 
-The complex exponential function is defined as:
+By Definition 4.4.1 (page 63), the complex exponential function is defined as:
 
 $$
 \exp: \mathbb{C} \to \mathbb{C} \setminus \{0\}, \quad z \mapsto e^z
@@ -26,16 +26,18 @@ $$
 \operatorname{Re}(e^z) = e^a\cos b, \qquad \operatorname{Im}(e^z) = e^a\sin b
 $$
 
+By Equation (4.10) (page 68):
+
 $$
 |e^z| = \sqrt{(e^a\cos b)^2 + (e^a\sin b)^2} = e^a = e^{\operatorname{Re}(z)}, \qquad \arg(e^z) = b + 2\pi k = \operatorname{Im}(z) + 2\pi k, \quad k \in \mathbb{Z}
 $$
 
 > [!note] Range
-> Because $e^{\operatorname{Re}(z)} > 0$ for all $z \in \mathbb{C}$, the exponential is never zero: $|e^z| \neq 0 \implies e^z \neq 0$.
+> Because $e^{\operatorname{Re}(z)} > 0$ for all $z \in \mathbb{C}$, the exponential is never zero: $|e^z| \neq 0 \implies e^z \neq 0$ (Theorem 4.4.2, page 64).
 
-## Algebraic Properties
+## Algebraic Properties (Theorem 4.4.2, page 64)
 
-For all $z, z_1, z_2 \in \mathbb{C}$ and $n \in \mathbb{Z}$:
+By Theorem 4.4.2 (and Lemma 5.3.2 for conjugation), for all $z, z_1, z_2 \in \mathbb{C}$ and $n \in \mathbb{Z}$:
 
 $$
 \begin{aligned}
@@ -68,9 +70,9 @@ $$
 e^0 = 1, \quad e^{i\pi/2} = i, \quad e^{i\pi} = -1 \implies e^{i\pi} + 1 = 0, \quad e^{i3\pi/2} = -i, \quad e^{2\pi i} = 1
 $$
 
-## Solving $e^z = w$
+## Solving $e^z = w$ (Lemma 4.6.1, page 68)
 
-For $w \in \mathbb{C}$:
+By Lemma 4.6.1, for $w \in \mathbb{C}$:
 
 $$
 e^z = w \iff \begin{cases}

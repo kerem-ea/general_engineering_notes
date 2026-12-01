@@ -6,17 +6,17 @@ tags:
 
 # Complex Degree-Two Polynomials
 
-(book section 5.2 and 5.3, pages 74-80)
+(book section 5.2 and 5.4, pages 74-75, 81-82)
 
-## General Form in $\mathbb{C}[Z]$
+## General Form in $\mathbb{C}[Z]$ (Theorem 5.4.2, page 82)
 
-For $aZ^2 + bZ + c \in \mathbb{C}[Z]$ with $a \neq 0$:
+For $aZ^2 + bZ + c \in \mathbb{C}[Z]$ with $a \neq 0$, completing the square (Equations (5.2) and (5.3), pages 74-75) yields:
 
 $$
 (2az + b)^2 = b^2 - 4ac
 $$
 
-Let $s \in \mathbb{C}$ satisfy the degree-two binomial equation:
+By Theorem 5.4.2, let $s \in \mathbb{C}$ satisfy the degree-two binomial equation (solved via Theorem 5.4.1):
 
 $$
 s^2 = b^2 - 4ac

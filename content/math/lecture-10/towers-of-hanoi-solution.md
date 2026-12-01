@@ -8,9 +8,9 @@ tags:
 
 (book section 3.3, pages 42-44)
 
-## Recurrence Relation
+## Recurrence Relation (Equation (3.8), page 44)
 
-The minimal move count $T(n)$ satisfies:
+The minimal move count $T(n)$ satisfies Equation (3.8):
 
 $$
 T(1) = 1, \qquad T(n) = 2T(n - 1) + 1 \quad (n \geq 2)

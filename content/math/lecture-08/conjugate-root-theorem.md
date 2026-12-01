@@ -8,9 +8,9 @@ tags:
 
 (book section 5.3, pages 77-79)
 
-## Theorem Statement
+## Theorem Statement (Lemma 5.3.3, page 79)
 
-Let $p(Z) = \sum_{k=0}^n a_k Z^k \in \mathbb{R}[Z]$ be a polynomial with real coefficients ($a_k \in \mathbb{R}$ for all $k$).
+By Lemma 5.3.3, let $p(Z) = \sum_{k=0}^n a_k Z^k \in \mathbb{R}[Z]$ be a polynomial with real coefficients ($a_k \in \mathbb{R}$ for all $k$). Then:
 
 $$
 \forall \lambda \in \mathbb{C}: \quad p(\lambda) = 0 \implies p(\overline{\lambda}) = 0
@@ -28,7 +28,7 @@ $$
 \overline{\sum_{k=0}^n a_k \lambda^k} = \overline{0} = 0
 $$
 
-Applying linearity and power rules of conjugation:
+Applying linearity and power rules of conjugation (Lemma 5.3.1, page 77):
 
 $$
 \sum_{k=0}^n \overline{a_k} \cdot \overline{\lambda^k} = \sum_{k=0}^n \overline{a_k} \cdot (\overline{\lambda})^k = 0

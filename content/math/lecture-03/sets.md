@@ -42,6 +42,8 @@ B\subseteq A
 \forall x\,(x\in B\to x\in A)
 $$
 
+By Lemma 2.1.1 (page 18), two sets are equal if and only if $A \subseteq B$ and $A \supseteq B$.
+
 The empty set $\varnothing$ is a subset of every set:
 
 $$

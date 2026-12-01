@@ -6,13 +6,13 @@ tags:
 
 # Guessing Method for Particular Solutions
 
-(book section 13.2, pages 262-264)
+(book section 13.2 and 13.3, pages 250-251, 264-265)
 
-The guessing method, also known as the method of undetermined coefficients, provides an efficient algebraic technique for finding a particular solution $\mathbf{x}_{\text{part}}(t)$ to an inhomogeneous linear system $\mathbf{x}'(t) = A\mathbf{x}(t) + \mathbf{q}(t)$ without integration.
+The guessing method, also known as the method of undetermined coefficients, provides an efficient algebraic technique for finding a particular solution $\mathbf{x}_{\text{part}}(t)$ to an inhomogeneous linear system $\mathbf{x}'(t) = A\mathbf{x}(t) + \mathbf{q}(t)$ (Definition 13.2.1) without integration, after which the full solution follows from Theorem 13.2.1.
 
-## General Strategy (Ansatz Method)
+## General Strategy (Ansatz Method, Example 13.3.5)
 
-The principle is to select a trial solution (ansatz) that mirrors the algebraic form of the forcing vector $\mathbf{q}(t)$, differentiate it, substitute it into the ODE system, and solve the resulting algebraic linear equations for the unknown coefficient vectors (Theorem 13.2.8).
+The principle (illustrated for scalar ODEs in Example 13.3.5, pages 264-265, and extended directly to first-order linear systems) is to select a trial solution (ansatz) that mirrors the algebraic form of the forcing vector $\mathbf{q}(t)$, differentiate it, substitute it into the ODE system, and solve the resulting algebraic linear equations for the unknown coefficient vectors.
 
 ## Common Forcing Forms and Trial Functions
 

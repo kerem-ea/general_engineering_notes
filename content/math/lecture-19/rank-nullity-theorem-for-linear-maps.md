@@ -6,15 +6,15 @@ tags:
 
 # Rank-Nullity Theorem for Linear Maps
 
-(book section 11.3, pages 209-214)
+(book section 11.4, pages 214-217)
 
 The Rank-Nullity Theorem provides a conservation law relating the dimension of the domain, the dimension of the kernel, and the dimension of the image of a linear map.
 
 *(For the matrix rank-nullity theorem, see [[dimension-and-rank-nullity|Rank-Nullity Theorem]].)*
 
-## Statement of the Theorem
+## Statement of the Theorem (Corollary 11.4.4, page 217)
 
-Let $V_1$ and $V_2$ be vector spaces over a field $\mathbb{F}$, with $V_1$ finite-dimensional. For any linear map $L: V_1 \to V_2$:
+By Corollary 11.4.4, let $V_1$ and $V_2$ be vector spaces over a field $\mathbb{F}$, with $V_1$ finite-dimensional. For any linear map $L: V_1 \to V_2$:
 
 $$\dim(\ker(L)) + \dim(\mathrm{image}(L)) = \dim(V_1)$$
 
@@ -56,9 +56,9 @@ Let $L: V_1 \to V_2$ with $\dim V_1 = n$ and $\dim V_2 = m$:
    $$L \text{ is injective} \iff \ker(L) = \{\mathbf{0}\} \iff \dim(\mathrm{image} L) = n \iff L \text{ is surjective}$$
    Consequently, for spaces of equal finite dimension, showing injectivity automatically guarantees surjectivity, establishing that $L$ is a bijective isomorphism.
 
-## Solving Linear Map Equations $L(v) = w$
+## Solving Linear Map Equations $L(v) = w$ (Theorems 11.4.2 and 11.4.3, pages 215-216)
 
-To find all vectors $v \in V_1$ satisfying $L(v) = w$ for a specified target vector $w \in V_2$:
+To find all vectors $v \in V_1$ satisfying $L(v) = w$ for a specified target vector $w \in V_2$ (by Theorem 11.4.3 and Theorem 11.4.2):
 
 1. **Transform to Coordinates:** choose ordered bases $\beta$ and $\gamma$. The equation becomes:
    $${}_\gamma[L]_\beta \cdot [v]_\beta = [w]_\gamma$$

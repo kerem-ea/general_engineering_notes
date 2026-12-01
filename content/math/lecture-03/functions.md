@@ -46,4 +46,4 @@ $$
 (g\circ f)(a)=g(f(a))
 $$
 
-$f$ is applied first, then $g$.
+$f$ is applied first, then $g$. By Lemma 2.2.1 (page 24), function composition is associative: $(h \circ g) \circ f = h \circ (g \circ f)$.

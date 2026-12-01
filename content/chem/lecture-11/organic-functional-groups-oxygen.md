@@ -10,6 +10,12 @@ tags:
 
 Functional groups are specific groupings of atoms that exhibit characteristic chemical reactivity regardless of the larger carbon skeleton to which they are attached. Oxygen-containing organic families are distinguished by carbon-oxygen single ($\mathrm{C}-\mathrm{O}$) and double ($\mathrm{C}=\mathrm{O}$) bonds.
 
+## Classifying Functional Groups
+
+The reference chart below summarizes the major organic functional group families (hydrocarbons, oxygen-containing, nitrogen-containing, halides, and sulfur-containing groups), their general formulas, and representative examples:
+
+![[functional_groups.png]]
+
 ## Overview of Oxygen Functional Families
 
 | Family | General Formula | Functional Group Structure | Systematic Suffix | Characteristic Properties |

@@ -8,9 +8,9 @@ tags:
 
 (book section 5.5, pages 82-85)
 
-## Theorem Statement
+## Theorem Statement (Section 5.5, pages 82-85)
 
-For every $p(Z), d(Z) \in \mathbb{C}[Z]$ with $d(Z) \neq 0$, there exist **unique** polynomials $q(Z), r(Z) \in \mathbb{C}[Z]$ such that:
+As established in section 5.5 (and illustrated in Example 5.5.1, Equation (5.4)), for every $p(Z), d(Z) \in \mathbb{C}[Z]$ with $d(Z) \neq 0$, there exist **unique** polynomials $q(Z), r(Z) \in \mathbb{C}[Z]$ such that:
 
 $$
 p(Z) = d(Z) \cdot q(Z) + r(Z)
@@ -26,9 +26,9 @@ $$
 - $r(Z)$: **remainder**
 - Criterion for divisibility: $d(Z) \mid p(Z) \iff r(Z) = 0$
 
-## Degree and Coefficient Relations
+## Degree and Coefficient Relations (Equation (5.1))
 
-If $\deg(p) \geq \deg(d)$:
+Using Equation (5.1) (page 74), if $\deg(p) \geq \deg(d)$:
 
 $$
 \deg(q) = \deg(p) - \deg(d), \qquad \operatorname{lc}(q) = \frac{\operatorname{lc}(p)}{\operatorname{lc}(d)}

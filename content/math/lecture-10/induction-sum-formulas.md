@@ -8,9 +8,9 @@ tags:
 
 (book section 3.4, pages 45-47)
 
-## Sum of the First $n$ Natural Numbers
+## Sum of the First $n$ Natural Numbers (Example 3.4.1, page 47)
 
-Prove:
+Applying Corollary 3.4.2 (Example 3.4.1) and the summation recurrence (Equation (3.5), page 40), prove:
 
 $$
 P(n): \quad \sum_{k=1}^n k = \frac{n(n + 1)}{2}, \quad \forall n \in \mathbb{N}

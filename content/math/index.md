@@ -32,3 +32,8 @@ tags:
 - [[math/lecture-22/index|Lecture 22]]
 - [[math/lecture-23/index|Lecture 23]]
 - [[math/lecture-24/index|Lecture 24]]
+
+## Appendices
+
+- [[math/appendix/index|Appendices]]
+- [[math/appendix/differentiation-and-integration-rules|Differentiation and Integration Rules]]

@@ -6,11 +6,11 @@ tags:
 
 # Monotone Functions
 
-(book section 2.2, pages 26-27)
+(book section 2.3, pages 28-29)
 
 Monotonicity describes whether a [[functions|function]] steadily preserves or reverses the order of real numbers on its domain.
 
-## Strictly increasing
+## Strictly increasing (Equation (2.12))
 
 A function is **strictly increasing** if:
 
@@ -20,7 +20,7 @@ $$
 
 Examples include the [[math/lecture-06/exponential-and-logarithm|exponential function]] on $\mathbb R$ and the [[math/lecture-06/sine-function|sine function]] restricted to $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$.
 
-## Strictly decreasing
+## Strictly decreasing (Equation (2.13))
 
 A function is **strictly decreasing** if:
 
@@ -32,9 +32,9 @@ An example is the [[math/lecture-06/cosine-function|cosine function]] restricted
 
 Both types are classified as **strictly monotone**.
 
-## Important result
+## Important result (Lemma 2.3.1, page 28)
 
-Every strictly monotone function is [[injective-surjective-bijective#Injective|injective]]:
+By Lemma 2.3.1, every strictly monotone function is [[injective-surjective-bijective#Injective|injective]]:
 
 $$
 \text{strictly monotone}\implies\text{injective}

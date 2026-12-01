@@ -8,9 +8,9 @@ tags:
 
 (book section 3.5, pages 48-50)
 
-## Example 1: Inequality $n + 10 \leq n^2 - n$
+## Example 1: Inequality $n + 10 \leq n^2 - n$ (Example 3.5.1, pages 49-50)
 
-Prove:
+Applying Theorem 3.5.1 with base case $b = 5$ (Example 3.5.1), prove:
 
 $$
 P(n): \quad n + 10 \leq n^2 - n

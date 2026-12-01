@@ -8,17 +8,17 @@ tags:
 
 (book section 5.6, pages 87-89)
 
-## Fundamental Theorem of Algebra
+## Fundamental Theorem of Algebra (Theorem 5.6.1, page 87)
 
-Every polynomial with complex coefficients of degree at least $1$ has at least one complex root:
+By Theorem 5.6.1, every polynomial with complex coefficients of degree at least $1$ has at least one complex root:
 
 $$
 \forall p(Z) \in \mathbb{C}[Z] \text{ with } \deg(p(Z)) \geq 1: \quad \exists \lambda \in \mathbb{C} \text{ such that } p(\lambda) = 0
 $$
 
-## The Factor Theorem
+## The Factor Theorem (Lemma 5.6.2 and Equation (5.5), page 87)
 
-Let $p(Z) \in \mathbb{C}[Z]$ with $\deg(p(Z)) \geq 1$ and $\lambda \in \mathbb{C}$:
+By Lemma 5.6.2 (and Equation (5.5)), let $p(Z) \in \mathbb{C}[Z]$ with $\deg(p(Z)) \geq 1$ and $\lambda \in \mathbb{C}$:
 
 $$
 p(\lambda) = 0 \iff (Z - \lambda) \mid p(Z)

@@ -8,9 +8,9 @@ tags:
 
 (book section 5.6, pages 88-90)
 
-## Definition
+## Definition (Definition 5.6.1, page 88)
 
-The **multiplicity** of a root $\lambda$ of $p(Z)$, denoted $m(\lambda) \in \mathbb{N}$, is:
+By Definition 5.6.1, the **multiplicity** of a root $\lambda$ of $p(Z)$, denoted $m(\lambda) \in \mathbb{N}$ (at least $1$ by Lemma 5.6.2), is:
 
 $$
 m(\lambda) = \max \{ k \in \mathbb{N} \mid (Z - \lambda)^k \mid p(Z) \}
@@ -26,9 +26,9 @@ $$
 - $m(\lambda) = 2$: **double root**
 - $m(\lambda) \geq 2$: **multiple root**
 
-## Complete Factorization over $\mathbb{C}$
+## Complete Factorization over $\mathbb{C}$ (Theorem 5.6.3, page 89)
 
-Every polynomial $p(Z) = a_n Z^n + \dots + a_0 \in \mathbb{C}[Z]$ with $n \geq 1$ factors completely into linear factors:
+By Theorem 5.6.3, every polynomial $p(Z) = a_n Z^n + \dots + a_0 \in \mathbb{C}[Z]$ with $n \geq 1$ factors completely into linear factors:
 
 $$
 p(Z) = a_n \prod_{j=1}^n (Z - \lambda_j) = a_n (Z - \lambda_1)(Z - \lambda_2) \cdots (Z - \lambda_n)

@@ -24,23 +24,23 @@ $$\mathrm{id}_V(u + v) = u + v = \mathrm{id}_V(u) + \mathrm{id}_V(v)$$
 
 $$\mathrm{id}_V(c \cdot u) = c \cdot u = c \cdot \mathrm{id}_V(u)$$
 
-## Identity Mapping Matrix as Change-of-Basis
+## Identity Mapping Matrix as Change-of-Basis (Equation (11.6) and Lemma 11.3.4, pages 212-213)
 
 Let $\beta = (v_1, v_2, \dots, v_n)$ and $\gamma = (w_1, w_2, \dots, w_n)$ be two ordered bases of an $n$-dimensional vector space $V$.
 
-By the fundamental coordinate evaluation theorem:
+By the fundamental coordinate evaluation theorem (Theorem 11.3.1, Equation (11.6)):
 
 $${}_\gamma[\mathrm{id}_V]_\beta \cdot [v]_\beta = [\mathrm{id}_V(v)]_\gamma = [v]_\gamma$$
 
-Multiplying the matrix ${}_\gamma[\mathrm{id}_V]_\beta$ by the $\beta$-coordinate tuple of any vector $v$ produces its $\gamma$-coordinate tuple. Therefore:
+Multiplying the matrix ${}_\gamma[\mathrm{id}_V]_\beta$ by the $\beta$-coordinate tuple of any vector $v$ produces its $\gamma$-coordinate tuple. Therefore, by Lemma 11.3.4 (page 213):
 
 $${}_\gamma[\mathrm{id}_V]_\beta = {}_\gamma M_\beta = \begin{bmatrix} [v_1]_\gamma & [v_2]_\gamma & \cdots & [v_n]_\gamma \end{bmatrix} \in \mathbb{F}^{n \times n}$$
 
 The change-of-basis matrix from $\beta$ to $\gamma$ is precisely the mapping matrix of the identity map from basis $\beta$ to basis $\gamma$.
 
-## Core Algebraic Properties
+## Core Algebraic Properties (Lemma 10.3.2, page 187)
 
-Let $\beta, \gamma,$ and $\delta$ be ordered bases of a finite-dimensional vector space $V$:
+By Lemma 10.3.2 (and Lemma 11.3.4), let $\beta, \gamma,$ and $\delta$ be ordered bases of a finite-dimensional vector space $V$:
 
 1. **Identity with Respect to Identical Bases:**
    When the basis is unchanged, the identity map is represented by the standard identity matrix:
@@ -54,7 +54,7 @@ Let $\beta, \gamma,$ and $\delta$ be ordered bases of a finite-dimensional vecto
    Transitions compose across intermediate bases by matrix multiplication:
    $${}_\delta[\mathrm{id}_V]_\gamma \cdot {}_\gamma[\mathrm{id}_V]_\beta = {}_\delta[\mathrm{id}_V]_\beta$$
 
-## Change of Basis for General Linear Maps
+## Change of Basis for General Linear Maps (Lemma 11.3.5, page 213)
 
 Consider a linear map $L: V_1 \to V_2$ between two finite-dimensional vector spaces. Suppose:
 - The basis of the domain $V_1$ is changed from $\beta$ to $\beta'$.
@@ -64,7 +64,7 @@ Decomposing $L$ into compositions with identity maps:
 
 $$L = \mathrm{id}_{V_2} \circ L \circ \mathrm{id}_{V_1}$$
 
-Applying the composition theorem for mapping matrices:
+Applying the composition theorem for mapping matrices (Theorem 11.3.3, yielding Lemma 11.3.5):
 
 $${}_{\gamma'}[L]_{\beta'} = {}_{\gamma'}[\mathrm{id}_{V_2}]_\gamma \cdot {}_\gamma[L]_\beta \cdot {}_\beta[\mathrm{id}_{V_1}]_{\beta'}$$
 
@@ -73,9 +73,9 @@ Where:
 - ${}_\gamma[L]_\beta$ executes the original mapping.
 - ${}_{\gamma'}[\mathrm{id}_{V_2}]_\gamma$ translates old codomain coordinates into new codomain coordinates.
 
-## Linear Operators and Matrix Similarity
+## Linear Operators and Matrix Similarity (Lemma 12.1.3, page 224)
 
-For a linear operator on a single vector space $L: V \to V$, suppose we transform the basis from $\beta$ to $\gamma$:
+For a linear operator on a single vector space $L: V \to V$, suppose we transform the basis from $\beta$ to $\gamma$ (Lemma 12.1.3):
 
 $${}_\gamma[L]_\gamma = {}_\gamma[\mathrm{id}_V]_\beta \cdot {}_\beta[L]_\beta \cdot {}_\beta[\mathrm{id}_V]_\gamma$$
 

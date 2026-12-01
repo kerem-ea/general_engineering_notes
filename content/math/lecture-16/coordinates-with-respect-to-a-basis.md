@@ -10,9 +10,9 @@ tags:
 
 Let $W \subseteq F^m$ be a span of vectors with $\dim(W) = d$, and let $\beta = (\mathbf{w}_1, \ldots, \mathbf{w}_d)$ be an ordered basis of $W$.
 
-## Uniqueness of Representation
+## Uniqueness of Representation (Lemma 9.5.1, page 168)
 
-For every vector $\mathbf{w} \in W$, there exist **unique** scalars $c_1, \ldots, c_d \in F$ such that:
+By Lemma 9.5.1, for every vector $\mathbf{w} \in W$, there exist **unique** scalars $c_1, \ldots, c_d \in F$ such that:
 
 $$
 \mathbf{w} = c_1 \mathbf{w}_1 + \cdots + c_d \mathbf{w}_d
@@ -20,9 +20,9 @@ $$
 
 *Proof idea:* If $\mathbf{w} = \sum c_i \mathbf{w}_i = \sum \tilde{c}_i \mathbf{w}_i$, then $\sum (c_i - \tilde{c}_i) \mathbf{w}_i = \mathbf{0}$. Because the vectors $\mathbf{w}_i$ are linearly independent (see [[math/lecture-15/ordered-basis|Ordered Basis]]), all coefficients must be zero: $c_i = \tilde{c}_i$.
 
-## Coordinate Vector
+## Coordinate Vector (Definition 9.5.1, page 169)
 
-The **coordinate vector** of $\mathbf{w}$ with respect to $\beta$, denoted $[\mathbf{w}]_\beta$, is the column vector of these unique scalars:
+By Definition 9.5.1, the **coordinate vector** of $\mathbf{w}$ with respect to $\beta$, denoted $[\mathbf{w}]_\beta$, is the column vector of these unique scalars:
 
 $$
 [\mathbf{w}]_\beta = \begin{pmatrix} c_1 \\ c_2 \\ \vdots \\ c_d \end{pmatrix} \in F^d

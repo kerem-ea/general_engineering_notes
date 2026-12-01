@@ -10,13 +10,13 @@ tags:
 
 ## Problem Statement
 
-Let $T: \mathbb{N} \to \mathbb{N}$ be defined by the recurrence:
+Let $T: \mathbb{N} \to \mathbb{N}$ be defined by the recurrence (Equation (3.8), page 44):
 
 $$
 T(1) = 1, \qquad T(n) = 2T(n - 1) + 1 \quad (n \geq 2)
 $$
 
-Prove by mathematical induction:
+Prove by mathematical induction (Corollary 3.4.2, page 45):
 
 $$
 P(n): \quad T(n) = 2^n - 1, \quad \forall n \in \mathbb{N}

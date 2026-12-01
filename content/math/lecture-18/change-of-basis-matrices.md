@@ -18,9 +18,9 @@ The **change-of-basis matrix** from $\beta$ to $\gamma$, denoted ${}_\gamma M_\b
 
 $${}_\gamma M_\beta = \begin{bmatrix} [\mathbf{v}_1]_\gamma & [\mathbf{v}_2]_\gamma & \cdots & [\mathbf{v}_n]_\gamma \end{bmatrix} \in F^{n \times n}$$
 
-## Coordinate Transformation Law
+## Coordinate Transformation Law (Theorem 10.3.1, page 185)
 
-For any vector $\mathbf{v} \in V$, multiplication by ${}_\gamma M_\beta$ transforms coordinates from basis $\beta$ to basis $\gamma$:
+By Theorem 10.3.1, for any vector $\mathbf{v} \in V$, multiplication by ${}_\gamma M_\beta$ transforms coordinates from basis $\beta$ to basis $\gamma$:
 
 $${}_\gamma M_\beta [\mathbf{v}]_\beta = [\mathbf{v}]_\gamma$$
 
@@ -28,9 +28,9 @@ $${}_\gamma M_\beta [\mathbf{v}]_\beta = [\mathbf{v}]_\gamma$$
 Writing $\mathbf{v} = c_1 \mathbf{v}_1 + \cdots + c_n \mathbf{v}_n$ where $[\mathbf{v}]_\beta = (c_1, \ldots, c_n)^T$:
 $${}_\gamma M_\beta [\mathbf{v}]_\beta = \sum_{j=1}^n c_j [\mathbf{v}_j]_\gamma = \left[ \sum_{j=1}^n c_j \mathbf{v}_j \right]_\gamma = [\mathbf{v}]_\gamma$$
 
-## Algebraic Properties
+## Algebraic Properties (Lemma 10.3.2, page 187)
 
-For ordered bases $\beta, \gamma, \delta$ of an $n$-dimensional space $V$:
+By Lemma 10.3.2 (parts i-iii), for ordered bases $\beta, \gamma, \delta$ of an $n$-dimensional space $V$:
 
 ### 1. Transitivity (Matrix Multiplication Chain)
 $${}_\delta M_\gamma \cdot {}_\gamma M_\beta = {}_\delta M_\beta$$

@@ -18,9 +18,9 @@ $$
 
 If $d(Z) \mid p(Z)$, then $d(Z)$ and $q(Z)$ are **factors** of $p(Z)$.
 
-## Factor Relation to Roots
+## Factor Relation to Roots (Lemma 5.5.1, page 82)
 
-For any $\lambda \in \mathbb{C}$ and $p(Z) = d(Z) \cdot q(Z)$:
+By Lemma 5.5.1, for any $\lambda \in \mathbb{C}$ and $p(Z) = d(Z) \cdot q(Z)$:
 
 $$
 p(\lambda) = 0 \iff d(\lambda) \cdot q(\lambda) = 0 \iff d(\lambda) = 0 \quad \lor \quad q(\lambda) = 0
@@ -32,9 +32,9 @@ $$
 \operatorname{Roots}(p) = \operatorname{Roots}(d) \cup \operatorname{Roots}(q)
 $$
 
-## Degree Constraint on Factors
+## Degree Constraint on Factors (Equation (5.1))
 
-For non-zero polynomials:
+For non-zero polynomials, by Equation (5.1) (page 74):
 
 $$
 p(Z) = d(Z) \cdot q(Z) \implies \deg(p) = \deg(d) + \deg(q)

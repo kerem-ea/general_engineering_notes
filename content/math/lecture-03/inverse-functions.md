@@ -8,7 +8,7 @@ tags:
 
 (book section 2.2, pages 26-28)
 
-A [[functions|function]] has an **inverse** if its effect can be reversed.
+A [[functions|function]] has an **inverse** (Definition 2.2.1, page 26) if its effect can be reversed.
 
 For a [[injective-surjective-bijective#Bijective|bijective function]]:
 
@@ -16,13 +16,7 @@ $$
 f:A\to B
 $$
 
-the inverse function is:
-
-$$
-f^{-1}:B\to A
-$$
-
-It satisfies:
+the inverse function $f^{-1}:B\to A$ satisfies:
 
 $$
 f\circ f^{-1}=\operatorname{id}_B
@@ -34,7 +28,7 @@ $$
 f^{-1}\circ f=\operatorname{id}_A
 $$
 
-Therefore:
+By Lemma 2.2.2 (page 26):
 
 $$
 f\text{ is bijective}

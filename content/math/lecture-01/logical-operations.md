@@ -12,9 +12,9 @@ Logical connectives combine or modify [[propositions-and-truth-values|propositio
 
 ## Basic connectives
 
-1. **Conjunction (AND, $\land$):** The statement $P \land Q$ is true if and only if both $P$ and $Q$ are true.
-2. **Disjunction (OR, $\lor$):** The statement $P \lor Q$ is true if at least one of $P$ or $Q$ is true (inclusive OR).
-3. **Negation (NOT, $\neg$):** The statement $\neg P$ reverses the truth value of $P$.
+1. **Conjunction (AND, $\land$, Definition 1.2.1):** The statement $P \land Q$ is true if and only if both $P$ and $Q$ are true.
+2. **Disjunction (OR, $\lor$, Definition 1.2.2):** The statement $P \lor Q$ is true if at least one of $P$ or $Q$ is true (inclusive OR).
+3. **Negation (NOT, $\neg$, Definition 1.2.3):** The statement $\neg P$ reverses the truth value of $P$.
 
 ![[logic_symbols.jpg]]
 

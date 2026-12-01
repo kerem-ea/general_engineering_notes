@@ -10,13 +10,13 @@ tags:
 
 Extends [[determinants|Determinants]]: the determinant does not have to be expanded along the first column.
 
-## Laplace Expansion
+## Laplace Expansion (Theorem 8.2.1, Equations (8.3) and (8.4), page 140)
 
-Along **any column $j$:**
+Along **any column $j$** (Equation (8.3)):
 
 $$\det(A) = \sum_{i=1}^{n} (-1)^{i+j} \, a_{ij} \cdot \det(A(i;j))$$
 
-Along **any row $i$:**
+Along **any row $i$** (Equation (8.4)):
 
 $$\det(A) = \sum_{j=1}^{n} (-1)^{i+j} \, a_{ij} \cdot \det(A(i;j))$$
 
@@ -35,18 +35,18 @@ $$= 3 - 12 + 9 = 0$$
 
 Same result as expanding along column 1.
 
-## Key Properties
+## Key Properties (pages 142-143)
 
-**Transpose:**
+**Transpose (Corollary 8.2.2, page 142):**
 $$\det(A^T) = \det(A)$$
 
-**Multiplicativity:**
+**Multiplicativity (Theorem 8.2.3, page 142):**
 $$\det(AB) = \det(A) \cdot \det(B)$$
 
-### Consequences
+### Consequences (Corollaries 8.2.4, 8.2.5, and 8.2.6, pages 142-143)
 
-- $A$ invertible $\iff \det(A) \neq 0$
-- Columns of $A$ linearly independent $\iff \det(A) \neq 0$
-- $A\mathbf{x} = \mathbf{0}$ has only $\mathbf{x} = \mathbf{0}$ as solution $\iff \det(A) \neq 0$
+- $A$ invertible $\iff \det(A) \neq 0$ (Corollary 8.2.4)
+- Columns of $A$ linearly independent $\iff \det(A) \neq 0$ (Corollary 8.2.5)
+- $A\mathbf{x} = \mathbf{0}$ has only $\mathbf{x} = \mathbf{0}$ as solution $\iff \det(A) \neq 0$ (Corollary 8.2.6)
 
 All three are equivalent by combining with the rank criterion from [[math/lecture-13/square-matrices-and-inverses|Square Matrices and Inverses]].

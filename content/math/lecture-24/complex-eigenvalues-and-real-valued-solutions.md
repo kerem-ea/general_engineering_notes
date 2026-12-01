@@ -6,15 +6,15 @@ tags:
 
 # Complex Eigenvalues and Real-Valued Solutions
 
-(book section 13.2, pages 257-261)
+(book section 13.1 and 13.2, pages 248, 257-259)
 
 When a real matrix $A \in \mathbb{R}^{n \times n}$ has non-real roots in its characteristic polynomial, the eigenvalues and eigenvectors occur in complex conjugate pairs. In engineering systems, complex eigenvalues represent oscillatory dynamics, including vibrations, wave propagation, and alternating current circuits.
 
-## Complex Conjugate Pairs (Theorem 13.2.5)
+## Complex Conjugate Pairs (Lemma 13.1.3, Lemma 5.3.3, and Theorem 13.2.5, pages 248, 257)
 
-Let $A \in \mathbb{R}^{n \times n}$ be a real matrix. If $\lambda = \alpha + i\beta$ (with $\beta \neq 0$) is an eigenvalue of $A$ with eigenvector $\mathbf{v} = \mathbf{u} + i\mathbf{w}$ where $\mathbf{u}, \mathbf{w} \in \mathbb{R}^n$, then the complex conjugate $\overline{\lambda} = \alpha - i\beta$ is also an eigenvalue with conjugate eigenvector $\overline{\mathbf{v}} = \mathbf{u} - i\mathbf{w}$.
+Let $A \in \mathbb{R}^{n \times n}$ be a real matrix. By Lemma 5.3.3 (Conjugate Root Theorem), if $\lambda = \alpha + i\beta$ (with $\beta \neq 0$) is an eigenvalue of $A$ with eigenvector $\mathbf{v} = \mathbf{u} + i\mathbf{w}$ where $\mathbf{u}, \mathbf{w} \in \mathbb{R}^n$, then the complex conjugate $\overline{\lambda} = \alpha - i\beta$ is also an eigenvalue with conjugate eigenvector $\overline{\mathbf{v}} = \mathbf{u} - i\mathbf{w}$.
 
-A complex solution to $\mathbf{x}'(t) = A\mathbf{x}(t)$ is given by:
+By Lemma 13.1.3 ($(e^{\lambda t})' = \lambda e^{\lambda t}$) and Theorem 13.2.5, a complex solution to $\mathbf{x}'(t) = A\mathbf{x}(t)$ is given by:
 
 $$
 \mathbf{z}(t) = e^{\lambda t}\mathbf{v} = e^{(\alpha + i\beta)t}(\mathbf{u} + i\mathbf{w})
@@ -29,9 +29,9 @@ $$
 \end{aligned}
 $$
 
-## Extracting Real Fundamental Solutions (Corollary 13.2.6)
+## Extracting Real Fundamental Solutions (Corollary 13.2.6, pages 257-258)
 
-Because $A$ is real, both the real part and the imaginary part of any complex solution are individually real-valued solutions to the ODE:
+Because $A$ is real, by Corollary 13.2.6, both the real part and the imaginary part of any complex solution are individually real-valued solutions to the ODE:
 
 $$
 \begin{aligned}

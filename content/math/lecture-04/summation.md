@@ -16,9 +16,9 @@ $$
 \sum_{k=1}^{n} z_k
 $$
 
-## Recursive definition
+## Recursive definition (Equation (3.5))
 
-The summation is itself defined [[recursive-functions|recursively]]:
+The summation is itself defined [[recursive-functions|recursively]] by Equation (3.5) (page 40):
 
 $$
 \sum_{k=1}^{n} z_k =

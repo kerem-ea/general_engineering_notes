@@ -8,7 +8,7 @@ tags:
 
 (book section 2.3, pages 28-35)
 
-## Square function
+## Square function (Example 2.3.1, page 29)
 
 Consider:
 
@@ -35,14 +35,14 @@ h:\mathbb R_{\ge0}\to\mathbb R_{\ge0},
 \qquad h(x)=x^2
 $$
 
-Then $h$ is bijective and:
+Then $h$ is strictly increasing (hence injective by Lemma 2.3.1) and surjective, so $h$ is bijective and has an inverse (Lemma 2.2.2):
 
 $$
 h^{-1}(x)=\sqrt{x}
 $$
 
-## Exponential function
+## Exponential function (Example 2.3.2, pages 29-30)
 
-The exponential function $\exp(x) = e^x$ is strictly increasing, surjective onto $\mathbb{R}_{>0}$, and therefore bijective with inverse $\ln(x)$.
+The exponential function $\exp(x) = e^x$ is strictly increasing (hence injective by Lemma 2.3.1), surjective onto $\mathbb{R}_{>0}$, and therefore bijective with inverse $\ln(x)$ (Lemma 2.2.2).
 
 For the full treatment, domain and codomain analysis, and inverse properties, see [[math/lecture-06/exponential-and-logarithm|Exponential and Logarithm Functions]].

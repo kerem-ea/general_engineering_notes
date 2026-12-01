@@ -6,11 +6,11 @@ tags:
 
 # Irreducible Real Quadratic Factors
 
-(book section 5.3, pages 78-80)
+(book section 5.3 and 5.6, pages 78-80, 90)
 
 ## Construction from Conjugate Pairs
 
-Let $\lambda = a + bi \in \mathbb{C} \setminus \mathbb{R}$ with $b \neq 0$. The conjugate root is $\overline{\lambda} = a - bi \neq \lambda$.
+Let $\lambda = a + bi \in \mathbb{C} \setminus \mathbb{R}$ with $b \neq 0$. By Lemma 5.3.3, the conjugate root is $\overline{\lambda} = a - bi \neq \lambda$.
 
 Multiplying their corresponding linear factors in $\mathbb{C}[Z]$:
 
@@ -42,4 +42,4 @@ $$
 D = -4b^2 < 0
 $$
 
-Since $D < 0$, the quadratic factor has no real roots and cannot be factored further within $\mathbb{R}[Z]$.
+Since $D < 0$, by Theorem 5.2.1 the quadratic factor has no real roots and cannot be factored further within $\mathbb{R}[Z]$. These irreducible quadratic terms appear in the real factorization of Corollary 5.6.4 (Equation (5.6), page 90).

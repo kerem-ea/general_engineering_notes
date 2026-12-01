@@ -34,7 +34,7 @@ $$
 g: [0, \pi] \to [-1, 1], \quad g(x) = \cos(x)
 $$
 
-On $[0, \pi]$, the function is [[math/lecture-03/monotone-functions#Strictly decreasing|strictly decreasing]] and surjective, so it is bijective. Its inverse is the **arccosine function**:
+On $[0, \pi]$, the function is [[math/lecture-03/monotone-functions#Strictly decreasing|strictly decreasing]] (hence injective by Lemma 2.3.1) and surjective, so it is bijective. By Lemma 2.2.2, it has an inverse function (Definition 2.2.1), the **arccosine function**:
 
 $$
 \arccos: [-1, 1] \to [0, \pi]

@@ -8,7 +8,7 @@ tags:
 
 (book section 6.2, pages 98-104)
 
-## Coefficient and Augmented Matrix
+## Coefficient and Augmented Matrix (Definition 6.2.1, pages 98-99)
 
 $$
 A = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ \vdots & & \vdots \\ a_{m1} & \cdots & a_{mn} \end{pmatrix},
@@ -27,7 +27,7 @@ $$
 | Scale a row | $R_j \leftarrow c \cdot R_j$ | $c \in F \setminus \{0\}$ |
 | Add a multiple of a row | $R_i \leftarrow R_i + d \cdot R_j$ | $i \neq j$, $d \in F$ |
 
-**Theorem:** Elementary row operations do **not** change the solution set of the system.
+**Theorem 6.2.1 (page 102):** Elementary row operations do **not** change the solution set of the system.
 
 So to solve a system: row-reduce $[A \mid b]$ and read off the solutions from the simpler system.
 

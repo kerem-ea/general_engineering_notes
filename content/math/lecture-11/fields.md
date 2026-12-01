@@ -8,9 +8,9 @@ tags:
 
 (book section 6.1, pages 92-93)
 
-## Definition
+## Definition (Definition 6.1.1, pages 92-93)
 
-A set $F$ with an addition and multiplication is a **field** if for all $a_1, a_2, a_3 \in F$:
+By Definition 6.1.1, a set $F$ with an addition and multiplication is a **field** if for all $a_1, a_2, a_3 \in F$:
 
 | Property | Rule |
 |----------|------|

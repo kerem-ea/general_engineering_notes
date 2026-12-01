@@ -12,17 +12,17 @@ tags:
 
 Mathematical induction proves statements parameterized by the natural numbers $n \in \mathbb{N} = \{1, 2, 3, \dots\}$.
 
-### Set Formulation
+### Set Formulation (Theorem 3.4.1, pages 44-45)
 
-Let $S \subseteq \mathbb{N}$:
+By Theorem 3.4.1 (Induction principle), let $S \subseteq \mathbb{N}$:
 
 $$
 \left( 1 \in S \quad \land \quad (\forall n \in \mathbb{N}_{\geq 2}: \; n - 1 \in S \implies n \in S) \right) \implies S = \mathbb{N}
 $$
 
-### Propositional Formulation
+### Propositional Formulation (Corollary 3.4.2, page 45)
 
-Let $P(n)$ be a predicate on $n \in \mathbb{N}$:
+By Corollary 3.4.2, let $P(n)$ be a predicate on $n \in \mathbb{N}$:
 
 $$
 \left( P(1) \quad \land \quad (\forall n \in \mathbb{N}_{\geq 2}: \; P(n - 1) \implies P(n)) \right) \implies \forall n \in \mathbb{N}: \; P(n)

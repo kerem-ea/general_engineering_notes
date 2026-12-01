@@ -14,7 +14,7 @@ We solve this by splitting the problem into cases using propositional logic ([[m
 
 ## Absolute Value Definition
 
-For any real expression $u$:
+For any real expression $u$ (Example 1.4.2, page 11; Example 2.2.7, page 28):
 
 $$
 |u| = \begin{cases}
@@ -34,13 +34,13 @@ $$
 C_1 \lor C_2 \lor \dots \lor C_k \equiv \top
 $$
 
-Conjoining an equation with a tautology preserves [[math/lecture-01/logical-equivalence-and-de-morgans-laws|logical equivalence]]:
+Conjoining an equation with a tautology preserves [[math/lecture-01/logical-equivalence-and-de-morgans-laws|logical equivalence]] by Theorem 1.3.3, Equation (1.17) ($P \land \mathbf{T} \Leftrightarrow P$):
 
 $$
 \text{Equation} \iff \text{Equation} \land (C_1 \lor C_2 \lor \dots \lor C_k)
 $$
 
-Distributing $\land$ over $\lor$ (using [[math/lecture-01/logical-equivalence-and-de-morgans-laws#Algebraic laws of propositional logic|distributive laws]]):
+Distributing $\land$ over $\lor$ using Theorem 1.3.1, Equation (1.7) ([[math/lecture-01/logical-equivalence-and-de-morgans-laws#Algebraic laws of propositional logic|distributive laws]]):
 
 $$
 (\text{Equation} \land C_1) \lor (\text{Equation} \land C_2) \lor \dots \lor (\text{Equation} \land C_k)

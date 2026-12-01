@@ -8,9 +8,9 @@ tags:
 
 (book section 5.6, pages 89-91)
 
-## Example 1: Multiplicity Determination
+## Example 1: Multiplicity Determination (Examples 5.6.1 and 5.6.2, pages 88-89)
 
-Factor $p(Z) = 2Z^5 + 9Z^4 - 18Z^3 - 108Z^2 + 243$:
+Applying Definition 5.6.1 and Theorem 5.6.3 (Examples 5.6.1 and 5.6.2), factor $p(Z) = 2Z^5 + 9Z^4 - 18Z^3 - 108Z^2 + 243$:
 
 1. **Sub-polynomial grouping:**
    $$p(Z) = (2Z^2 + 3Z - 9)(Z^3 + 3Z^2 - 9Z - 27)$$
@@ -32,9 +32,9 @@ Factor $p(Z) = 2Z^5 + 9Z^4 - 18Z^3 - 108Z^2 + 243$:
 
 Total sum of multiplicities: $3 + 1 + 1 = 5 = \deg(p)$.
 
-## Example 2: Real Factorization via Conjugate Pairs
+## Example 2: Real Factorization via Conjugate Pairs (Example 5.6.3, page 90)
 
-Factor $p(Z) = Z^4 + 4$ over $\mathbb{R}$:
+Applying Corollary 5.6.4 and Theorem 5.4.1 (Example 5.6.3(b)), factor $p(Z) = Z^4 + 4$ over $\mathbb{R}$:
 
 1. **Roots in $\mathbb{C}$:** Solve $z^4 = -4 = 4e^{i\pi}$:
    $$z \in \{1 + i, \quad 1 - i, \quad -1 + i, \quad -1 - i\}$$

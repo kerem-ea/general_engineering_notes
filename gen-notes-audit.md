@@ -39,6 +39,9 @@ content/
 │
 └── math/                                   (Mathematics course root)
     ├── index.md
+    ├── appendix/                           (Reference appendices & rule sheets)
+    │   ├── index.md
+    │   └── <appendix-slug>.md
     └── lecture-01/ … lecture-XX/
         ├── index.md
         └── <topic-slug>.md
@@ -46,10 +49,11 @@ content/
 
 ### Hierarchy Rules
 1. **Root (`content/index.md`):** Vault landing page. Links directly to subject indexes (`chem/index`, `cs/index`, `future_energy/index`, `math/index`).
-2. **Subject Root (`content/<subject>/index.md`):** Course overview and links to all lecture indexes (`lecture-01`, `lecture-02`, etc.).
+2. **Subject Root (`content/<subject>/index.md`):** Course overview and links to all lecture indexes (`lecture-01`, `lecture-02`, etc.) and any course appendices (`appendix/index`).
 3. **Lecture Directories (`content/<subject>/lecture-XX/`):** Always kebab-case with zero-padded two digits (`lecture-01` to `lecture-24`).
-4. **Lecture Index (`content/<subject>/lecture-XX/index.md`):** Contains lecture title, date metadata, and a bulleted list of topics under `## Topics`.
-5. **Topic Notes (`content/<subject>/lecture-XX/<topic-slug>.md`):** Atomic, self-contained Markdown files dedicated to one technical concept, derivation, or formula group.
+4. **Appendices (`content/<subject>/appendix/`):** Cross-lecture reference sheets and rule summaries (e.g., differentiation and integration rules under `content/math/appendix/`), indexed in `appendix/index.md` and linked from `<subject>/index.md`.
+5. **Lecture Index (`content/<subject>/lecture-XX/index.md`):** Contains lecture title, date metadata, and a bulleted list of topics under `## Topics`.
+6. **Topic Notes (`content/<subject>/lecture-XX/<topic-slug>.md`):** Atomic, self-contained Markdown files dedicated to one technical concept, derivation, or formula group.
 
 ---
 
@@ -159,17 +163,19 @@ For subjects grounded in course textbooks, every atomic concept note must includ
 
 ### Mathematics (`math`)
 - **Primary Source:** *Math 1a Textbook* (DTU Mathematics 1a).
-- **Format:** `(book section X.Y, pages A-B)` or `(book section X.Y and Z.W, pages A-B, C-D)`
+- **Header Format:** `(book section X.Y, pages A-B)` or `(book section X.Y and Z.W, pages A-B, C-D)`
 - **Page Range Delimiter:** Hyphen (`-`)
 - **Example:**
   ```markdown
   # Linear First-Order Differential Equations
 
-  (book section 13.0 and 13.1, pages 242-247)
+  (book section 13.0 and 13.1, pages 243-247)
 
   An ordinary differential equation (ODE) expresses...
   ```
-- **Inline Specific Definitions / Theorems:** May be referenced in body text using `(book definition X.Y.Z)` or `(book theorem X.Y.Z)`.
+- **Required Specific Theorem / Lemma / Definition Citations:** Every definition, lemma, theorem, corollary, proposition, worked example, or numbered equation taken from the textbook **must** explicitly include its exact textbook identifier in the section heading or inline prose (e.g., `(Definition 1.2.1)`, `(Lemma 4.6.1)`, `(Theorem 5.4.1)`, `(Corollary 6.4.3)`, `(Proposition 8.1.2)`, `(Equation (13.1))`, `(Example 5.4.1)`).
+  - Always verify numbers directly against the textbook PDF before citing; never guess or invent theorem/lemma numbers.
+  - Reference appendices (such as `appendix/differentiation-and-integration-rules.md`) must likewise cite exact appendix or section numbers (e.g., `Appendix A.2`, `Lemma 13.1.3`).
 
 ### Chemistry (`chem`)
 - **Primary Source:** *OpenStax Chemistry 2e*.

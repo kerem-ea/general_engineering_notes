@@ -18,13 +18,13 @@ $$
 a_1\neq a_2\implies f(a_1)\neq f(a_2)
 $$
 
-Equivalently (by [[math/lecture-01/proof-methods#2 Proof by contrapositive|contrapositive]]):
+Equivalently (by contraposition, Theorem 1.3.4, Equation (1.21)):
 
 $$
 f(a_1)=f(a_2)\implies a_1=a_2
 $$
 
-Every [[monotone-functions|strictly monotone function]] is injective.
+Every [[monotone-functions|strictly monotone function]] is injective (Lemma 2.3.1, page 28).
 
 ## Surjective
 
@@ -50,4 +50,4 @@ f\text{ bijective}
 f\text{ injective}\land f\text{ surjective}
 $$
 
-A function has a well-defined [[inverse-functions|inverse function]] if and only if it is bijective. For concrete examples, see [[example-functions|Example Functions]] (such as restricted $x^2$), [[math/lecture-06/exponential-and-logarithm|Exponential and Logarithm Functions]], and [[math/lecture-06/inverse-trigonometric-functions|Inverse Trigonometric Functions]].
+A function has a well-defined [[inverse-functions|inverse function]] if and only if it is bijective (Lemma 2.2.2, page 26). For concrete examples, see [[example-functions|Example Functions]] (such as restricted $x^2$), [[math/lecture-06/exponential-and-logarithm|Exponential and Logarithm Functions]], and [[math/lecture-06/inverse-trigonometric-functions|Inverse Trigonometric Functions]].

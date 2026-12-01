@@ -8,9 +8,9 @@ tags:
 
 (book section 4.2 and 5.3, pages 56-59, 77-80)
 
-## Algebraic Properties
+## Algebraic Properties (Lemma 5.3.1, page 77)
 
-For all $z, z_1, z_2 \in \mathbb{C}$ and $n \in \mathbb{Z}$:
+By Definition 4.2.3 and Lemma 5.3.1 (parts i-v), for all $z, z_1, z_2 \in \mathbb{C}$ and $n \in \mathbb{Z}$:
 
 $$
 \begin{aligned}
@@ -32,9 +32,9 @@ $$
 z \in i\mathbb{R} \iff \overline{z} = -z
 $$
 
-## Conjugation and Polar Form
+## Conjugation and Polar Form (Lemma 5.3.2, page 78)
 
-For $z = |z|e^{i\arg(z)}$ and $\alpha \in \mathbb{R}$:
+By Lemma 5.3.2, for $z = |z|e^{i\arg(z)}$ and $\alpha \in \mathbb{R}$:
 
 $$
 \overline{e^z} = e^{\overline{z}}

@@ -10,33 +10,33 @@ tags:
 
 Every linear map between finite-dimensional vector spaces can be uniquely represented by a matrix once ordered bases for the domain and codomain are chosen. Conversely, every matrix defines a linear transformation via matrix-vector multiplication.
 
-## Standard Matrix Linear Maps
+## Standard Matrix Linear Maps (Definition 11.1.1 and Lemma 11.1.1, page 197)
 
-Given an $m \times n$ matrix $A \in \mathbb{F}^{m \times n}$, the function $L_A: \mathbb{F}^n \to \mathbb{F}^m$ defined by:
+Given an $m \times n$ matrix $A \in \mathbb{F}^{m \times n}$, the function $L_A: \mathbb{F}^n \to \mathbb{F}^m$ defined by Definition 11.1.1:
 
 $$L_A(v) = A \cdot v, \quad \forall v \in \mathbb{F}^n$$
 
-is a linear map because matrix multiplication distributes over addition and commutes with scalar multiplication:
+is a linear map by Lemma 11.1.1 because matrix multiplication distributes over addition and commutes with scalar multiplication:
 
 $$A(u + v) = A u + A v, \quad A(c \cdot u) = c(A u)$$
 
-## General Matrix Representation of a Linear Map
+## General Matrix Representation of a Linear Map (Theorem 11.3.1 and Definition 11.3.1, pages 207-208)
 
 Let $V_1$ and $V_2$ be finite-dimensional vector spaces over $\mathbb{F}$ with:
 - $\beta = (v_1, v_2, \dots, v_n)$: an ordered basis of $V_1$ ($\dim V_1 = n$).
 - $\gamma = (w_1, w_2, \dots, w_m)$: an ordered basis of $V_2$ ($\dim V_2 = m$).
 
-Let $L: V_1 \to V_2$ be a linear map. The **mapping matrix** of $L$ relative to bases $\beta$ and $\gamma$, denoted by ${}_\gamma[L]_\beta$, is the $m \times n$ matrix whose $j$-th column is the coordinate vector of $L(v_j)$ with respect to $\gamma$:
+Let $L: V_1 \to V_2$ be a linear map. By Theorem 11.3.1 and Definition 11.3.1, the **mapping matrix** of $L$ relative to bases $\beta$ and $\gamma$, denoted by ${}_\gamma[L]_\beta$, is the unique $m \times n$ matrix whose $j$-th column is the coordinate vector of $L(v_j)$ with respect to $\gamma$:
 
 $${}_\gamma[L]_\beta = \begin{bmatrix} [L(v_1)]_\gamma & [L(v_2)]_\gamma & \cdots & [L(v_n)]_\gamma \end{bmatrix} \in \mathbb{F}^{m \times n}$$
 
-### Fundamental Coordinate Evaluation Formula
+### Fundamental Coordinate Evaluation Formula (Theorem 11.3.1)
 
 For any arbitrary vector $v \in V_1$:
 
 $$[L(v)]_\gamma = {}_\gamma[L]_\beta \cdot [v]_\beta$$
 
-This formula reduces the abstract evaluation of any linear map $L(v)$ to standard numerical matrix-vector multiplication of coordinate tuples.
+This formula (giving $L = L_{{}_{\epsilon'}[L]_\epsilon}$ on numerical spaces by Corollary 11.3.2, page 208) reduces the abstract evaluation of any linear map $L(v)$ to standard numerical matrix-vector multiplication of coordinate tuples.
 
 ## Systematic Construction Algorithm
 

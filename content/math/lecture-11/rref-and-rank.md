@@ -8,16 +8,16 @@ tags:
 
 (book section 6.3, pages 104-109)
 
-## Pivot
+## Pivot (Definition 6.3.1, page 104)
 
 The **pivot** of a nonzero row is its left-most nonzero entry. Zero rows have no pivot.
 
-## Row Echelon Form (REF)
+## Row Echelon Form (REF) (Definition 6.3.2, page 105)
 
 1. Zero rows are at the bottom.
 2. Each pivot is strictly to the right of the pivot in the row above (no two pivots in the same column).
 
-## Reduced Row Echelon Form (RREF)
+## Reduced Row Echelon Form (RREF) (Definition 6.3.2, page 105)
 
 REF plus:
 
@@ -34,9 +34,9 @@ Entries to the left of and below a pivot are zero in REF. In RREF the entries ab
 | $\begin{pmatrix} 1&0&2&0&4 \\ 0&0&1&0&5 \\ 0&0&0&1&0 \end{pmatrix}$ | REF, not RREF (the $2$ above a pivot) |
 | $\begin{pmatrix} 1&0 \\ 0&1 \\ 0&1 \\ 0&0 \end{pmatrix}$ | not REF (two pivots in column 2) |
 
-## Rank
+## Rank (Definition 6.3.3, page 109)
 
-Every matrix can be brought to RREF by row operations, and the RREF is **unique**. The **rank** is
+Every matrix can be brought to RREF by row operations (Theorem 6.3.1, page 107), and the RREF is **unique** (Theorem 6.5.1, page 116). By Definition 6.3.3, the **rank** is
 
 $$
 \rho(A) = \text{number of pivots in the RREF of } A

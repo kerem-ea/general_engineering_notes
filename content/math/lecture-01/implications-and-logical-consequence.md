@@ -6,15 +6,15 @@ tags:
 
 # Implications and Logical Consequence
 
-(book section 1.3, pages 8-11)
+(book section 1.3, pages 5-10)
 
 ## Logical consequence
 
-A [[propositions-and-truth-values|proposition]] $Q$ is a **logical consequence** of $P$ (written $P \models Q$) if whenever $P$ is true, $Q$ must also be true. Equivalently, the conditional statement $P \to Q$ is a [[tautologies-and-contradictions|tautology]]. This concept forms the backbone of deductive [[proof-methods|proof methods]].
+A [[propositions-and-truth-values|proposition]] $Q$ is a **logical consequence** of $P$ (written $P \models Q$) if whenever $P$ is true, $Q$ must also be true. Equivalently, the conditional statement $P \Rightarrow Q$ is a [[tautologies-and-contradictions|tautology]]. This concept forms the backbone of deductive [[proof-methods|proof methods]].
 
-## Material implication ($P \to Q$)
+## Material implication ($P \to Q$, Definition 1.3.1)
 
-An implication $P \to Q$ reads "if $P$, then $Q$" ($P$ is the hypothesis/antecedent, $Q$ is the conclusion/consequent).
+An implication $P \to Q$ (written $P \Rightarrow Q$ in the textbook, Definition 1.3.1) reads "if $P$, then $Q$" ($P$ is the hypothesis/antecedent, $Q$ is the conclusion/consequent).
 
 An implication is false **only** when a true hypothesis leads to a false conclusion. When $P$ is false, the implication is vacuously true.
 
@@ -25,9 +25,11 @@ An implication is false **only** when a true hypothesis leads to a false conclus
 | $F$ | $T$ | $T$ |
 | $F$ | $F$ | $T$ |
 
-## Biconditional ($P \iff Q$ or $P \leftrightarrow Q$)
+Note also the equivalence $(P \Rightarrow Q) \Leftrightarrow (\neg P \lor Q)$ (Theorem 1.3.4, Equation (1.20)) and contraposition $(P \Rightarrow Q) \Leftrightarrow (\neg Q \Rightarrow \neg P)$ (Theorem 1.3.4, Equation (1.21)).
 
-A biconditional (bi-implication) $P \iff Q$ (often written $P \leftrightarrow Q$) reads "$P$ if and only if $Q$". It is a compound proposition that asserts both implications hold:
+## Biconditional ($P \iff Q$ or $P \leftrightarrow Q$, Definition 1.3.2)
+
+A biconditional (bi-implication) $P \iff Q$ (often written $P \leftrightarrow Q$, Definition 1.3.2) reads "$P$ if and only if $Q$". By Theorem 1.3.4, Equation (1.22), it is a compound proposition that asserts both implications hold:
 
 $$
 (P \leftrightarrow Q) \equiv (P \to Q) \land (Q \to P)

@@ -18,23 +18,23 @@ The **composite map** $(L_2 \circ L_1): V_1 \to V_3$ is defined by evaluating $L
 
 $$(L_2 \circ L_1)(v) = L_2(L_1(v)), \quad \forall v \in V_1$$
 
-### Proof of Linearity
+### Proof of Linearity (Theorem 11.2.1, page 205)
 
-The composite function $L_2 \circ L_1$ is itself a linear map:
+By Theorem 11.2.1, the composite function $L_2 \circ L_1$ is itself a linear map:
 
 1. **Additivity:**
    $$(L_2 \circ L_1)(u + v) = L_2(L_1(u + v)) = L_2(L_1(u) + L_1(v)) = L_2(L_1(u)) + L_2(L_1(v)) = (L_2 \circ L_1)(u) + (L_2 \circ L_1)(v)$$
 2. **Homogeneity:**
    $$(L_2 \circ L_1)(c \cdot u) = L_2(L_1(c \cdot u)) = L_2(c \cdot L_1(u)) = c \cdot L_2(L_1(u)) = c \cdot (L_2 \circ L_1)(u)$$
 
-## The Composition Theorem for Mapping Matrices
+## The Composition Theorem for Mapping Matrices (Theorem 11.3.3, page 210)
 
 Let $V_1, V_2,$ and $V_3$ be finite-dimensional vector spaces with chosen ordered bases:
 - $\beta = (u_1, \dots, u_n)$ for $V_1$ ($\dim V_1 = n$).
 - $\gamma = (v_1, \dots, v_m)$ for $V_2$ ($\dim V_2 = m$).
 - $\delta = (w_1, \dots, w_p)$ for $V_3$ ($\dim V_3 = p$).
 
-The mapping matrix of the composed linear map is the product of the individual mapping matrices:
+By Theorem 11.3.3, the mapping matrix of the composed linear map is the product of the individual mapping matrices:
 
 $${}_\delta[L_2 \circ L_1]_\beta = {}_\delta[L_2]_\gamma \cdot {}_\gamma[L_1]_\beta$$
 

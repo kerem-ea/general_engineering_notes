@@ -8,19 +8,19 @@ tags:
 
 (book section 4.6, pages 67-71)
 
-## Polar Form Representation
+## Polar Form Representation (Definition 4.6.1, page 67)
 
-Every non-zero complex number $z \in \mathbb{C} \setminus \{0\}$ has a polar representation:
+By Definition 4.6.1, every non-zero complex number $z \in \mathbb{C} \setminus \{0\}$ has a polar representation:
 
 $$
 z = r e^{i\alpha} = |z| e^{i\arg(z)} = r(\cos\alpha + i\sin\alpha)
 $$
 
-where $r = |z| > 0$ and $\alpha = \arg(z) \in \mathbb{R}$ (principal value $\operatorname{Arg}(z) \in (-\pi, \pi]$).
+where $r = |z| > 0$ and $\alpha = \arg(z) \in \mathbb{R}$ (principal value $\operatorname{Arg}(z) \in (-\pi, \pi]$). Equations of the form $e^z = w$ are solved in polar form via Lemma 4.6.1 (see [[complex-exponential-function#Solving e^z = w (Lemma 4.6.1, page 68)|Solving e^z = w]]).
 
-## Arithmetic Operations
+## Arithmetic Operations (Theorem 4.6.2, page 69)
 
-For $z_1 = r_1 e^{i\alpha_1}$ and $z_2 = r_2 e^{i\alpha_2}$ with $r_1, r_2 > 0$:
+By Theorem 4.6.2, for $z_1 = r_1 e^{i\alpha_1}$ and $z_2 = r_2 e^{i\alpha_2}$ with $r_1, r_2 > 0$:
 
 ### Multiplication
 

@@ -10,9 +10,9 @@ tags:
 
 Let $\mathbf{v}_1, \ldots, \mathbf{v}_n \in F^m$ be vectors over a field $F$.
 
-## Definition
+## Definition (Definition 9.1.1, page 152)
 
-The **span** of $\mathbf{v}_1, \ldots, \mathbf{v}_n$, denoted $\operatorname{Span}(\mathbf{v}_1, \ldots, \mathbf{v}_n)$, is the set of all possible linear combinations of these vectors:
+By Definition 9.1.1, the **span** of $\mathbf{v}_1, \ldots, \mathbf{v}_n$, denoted $\operatorname{Span}(\mathbf{v}_1, \ldots, \mathbf{v}_n)$, is the set of all possible linear combinations of these vectors:
 
 $$
 \operatorname{Span}(\mathbf{v}_1, \ldots, \mathbf{v}_n) = \{c_1\mathbf{v}_1 + \cdots + c_n\mathbf{v}_n \mid c_1, \ldots, c_n \in F\}
@@ -50,9 +50,9 @@ where $A = [\mathbf{v}_1 \;\cdots\; \mathbf{v}_n] \in F^{m \times n}$.
   \rho(A) = \rho([A \mid \mathbf{w}])
   $$
 
-## Eliminating Redundant Vectors
+## Eliminating Redundant Vectors (Theorem 9.1.1, page 156)
 
-If a spanning vector $\mathbf{v}_i$ can be written as a linear combination of the remaining vectors, it can be removed without altering the span:
+By Theorem 9.1.1, if a spanning vector $\mathbf{v}_i$ can be written as a linear combination of the remaining vectors, it can be removed without altering the span:
 
 $$
 \mathbf{v}_n \in \operatorname{Span}(\mathbf{v}_1, \ldots, \mathbf{v}_{n-1}) \implies \operatorname{Span}(\mathbf{v}_1, \ldots, \mathbf{v}_n) = \operatorname{Span}(\mathbf{v}_1, \ldots, \mathbf{v}_{n-1})

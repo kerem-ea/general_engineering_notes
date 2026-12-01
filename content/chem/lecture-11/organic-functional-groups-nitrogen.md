@@ -8,7 +8,7 @@ tags:
 
 (OpenStax Chemistry 2e, section 20.4, pages 986–991)
 
-Nitrogen atoms impart distinct acid-base properties and hydrogen-bonding characteristics to organic compounds. The two primary nitrogen-containing organic families are amines and amides.
+Nitrogen atoms impart distinct acid-base properties and hydrogen-bonding characteristics to organic compounds. The two primary nitrogen-containing organic families are amines and amides. See [[organic-functional-groups-oxygen#Classifying Functional Groups|Classifying Functional Groups]] for the full functional group classification chart (including imines and nitriles).
 
 ## Amines
 

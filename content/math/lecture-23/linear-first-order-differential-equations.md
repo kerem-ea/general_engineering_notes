@@ -6,13 +6,13 @@ tags:
 
 # Linear First-Order Differential Equations
 
-(book section 13.0 and 13.1, pages 242-247)
+(book section 13.0 and 13.1, pages 243-247)
 
-An ordinary differential equation (ODE) expresses a mathematical relationship between an unknown function and its derivatives. The order of an ODE is defined by the highest derivative appearing in the equation.
+An ordinary differential equation (ODE) expresses a mathematical relationship between an unknown function and its derivatives. By Definition 13.0.1 (page 243), the order of an ODE is defined by the highest derivative appearing in the equation.
 
-## Definition of First-Order Linear ODEs
+## Definition of First-Order Linear ODEs (Definition 13.0.2 and Equation (13.1), pages 243, 245)
 
-A linear first-order differential equation in the unknown real-valued function $x(t)$ has the general standard form:
+By Definition 13.0.2 and Equation (13.1), a linear first-order differential equation in the unknown real-valued function $x(t)$ has the general standard form:
 
 $$
 x'(t) = a(t)x(t) + q(t)
@@ -50,15 +50,15 @@ $$
 
 The solution space of the homogeneous equation forms a 1-dimensional vector space spanned by the basis function $e^{at}$ (see [[math/lecture-17/basis-and-dimension-of-vector-spaces|Basis and Dimension of Vector Spaces]]).
 
-## General Inhomogeneous Solution (Theorem 13.1.1)
+## General Inhomogeneous Solution (Theorem 13.1.1 and Corollary 13.1.2, pages 246-247)
 
-Let $A(t)$ be a primitive function (antiderivative) of $a(t)$, meaning $A'(t) = a(t)$. The general solution to the inhomogeneous linear ODE $x'(t) = a(t)x(t) + q(t)$ is:
+Let $A(t)$ be a primitive function (antiderivative) of $a(t)$, meaning $A'(t) = a(t)$ (see [[differentiation-and-integration-rules|Differentiation and Integration Rules]]). By Theorem 13.1.1 (page 246), the general solution to the inhomogeneous linear ODE $x'(t) = a(t)x(t) + q(t)$ is:
 
 $$
 x(t) = e^{A(t)} \int e^{-A(t)}q(t)\,dt + c e^{A(t)}, \quad c \in \mathbb{R}
 $$
 
-When $a(t) = a$ is constant, $A(t) = at$, and the formula reduces to:
+When $a(t) = a$ is constant, $A(t) = at$, and by Corollary 13.1.2 (page 247) the formula reduces to:
 
 $$
 x(t) = e^{at} \int e^{-at}q(t)\,dt + c e^{at}

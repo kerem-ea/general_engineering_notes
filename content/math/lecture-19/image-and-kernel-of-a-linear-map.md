@@ -6,15 +6,15 @@ tags:
 
 # Image and Kernel of a Linear Map
 
-(book section 11.2, pages 203-206)
+(book section 11.1, 11.2, and 11.4, pages 201, 205-206, 214-216)
 
 The image and kernel are fundamental subspaces characterizing the structure, injectivity, and surjectivity of a linear map.
 
 *(For matrix null spaces and column spaces, see [[kernel-and-column-space|Kernel and Column Space]].)*
 
-## The Kernel (Nullspace)
+## The Kernel (Nullspace) (Definition 11.2.1, page 205)
 
-Let $L: V_1 \to V_2$ be a linear map between vector spaces over $\mathbb{F}$. The **kernel** (or nullspace) of $L$, denoted by $\ker(L)$, is the set of all vectors in the domain mapped to the zero vector of the codomain:
+Let $L: V_1 \to V_2$ be a linear map between vector spaces over $\mathbb{F}$. By Definition 11.2.1, the **kernel** (or nullspace) of $L$, denoted by $\ker(L)$, is the set of all vectors in the domain mapped to the zero vector of the codomain (for matrix maps $L_A$, $\ker(L_A) = \ker A$ by Definition 11.1.2 and Equation (11.3), page 201):
 
 $$\ker(L) = \{v \in V_1 \mid L(v) = \mathbf{0}_{V_2}\}$$
 
@@ -52,9 +52,9 @@ A linear map $L: V_1 \to V_2$ is **surjective** (onto) if and only if its image 
 
 $$L \text{ is surjective} \iff \mathrm{image}(L) = V_2$$
 
-## Connection to Matrix Subspaces
+## Connection to Matrix Subspaces (Theorem 11.4.1 and Theorem 11.4.3, pages 214, 216)
 
-Let $\beta$ and $\gamma$ be ordered bases of $V_1$ and $V_2$, and let ${}_\gamma[L]_\beta$ be the corresponding mapping matrix:
+Let $\beta$ and $\gamma$ be ordered bases of $V_1$ and $V_2$, and let ${}_\gamma[L]_\beta$ be the corresponding mapping matrix (Theorem 11.4.3 for kernel, Theorem 11.4.1 for image, and Lemma 11.1.2 for $\operatorname{image}(L_A) = \operatorname{colsp}(A)$):
 
 $$\ker(L) = \{v \in V_1 \mid {}_\gamma[L]_\beta \cdot [v]_\beta = \mathbf{0}\}$$
 

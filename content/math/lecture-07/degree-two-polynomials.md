@@ -8,7 +8,7 @@ tags:
 
 (book section 5.2, pages 74-77)
 
-## Derivation via Completing the Square
+## Derivation via Completing the Square (Equations (5.2) and (5.3), pages 74-75)
 
 For $p(Z) = aZ^2 + bZ + c \in \mathbb{R}[Z]$ with $a \neq 0$:
 
@@ -25,9 +25,9 @@ $$
 D = b^2 - 4ac
 $$
 
-## Extended Square Root
+## Extended Square Root (Definition 5.2.1, page 75)
 
-For $D \in \mathbb{R}$, define the square root as:
+For $D \in \mathbb{R}$, Definition 5.2.1 defines the square root as:
 
 $$
 \sqrt{D} = \begin{cases}
@@ -44,9 +44,9 @@ $$
 z = \frac{-b \pm \sqrt{D}}{2a}
 $$
 
-## Classification of Roots
+## Classification of Roots (Theorem 5.2.1, page 75)
 
-For $p(Z) = aZ^2 + bZ + c \in \mathbb{R}[Z]$ with $a \neq 0$ and discriminant $D = b^2 - 4ac$:
+By Theorem 5.2.1, for $p(Z) = aZ^2 + bZ + c \in \mathbb{R}[Z]$ with $a \neq 0$ and discriminant $D = b^2 - 4ac$:
 
 The polynomial has precisely the roots:
 

@@ -8,9 +8,9 @@ tags:
 
 (book section 4.5, pages 65-67)
 
-## Statement
+## Statement (Equation (4.7), page 65)
 
-For every real number $t \in \mathbb{R}$:
+By Equation (4.7) (following Definition 4.4.1), for every real number $t \in \mathbb{R}$:
 
 $$
 e^{it} = \cos t + i\sin t
@@ -22,9 +22,9 @@ $$
 \operatorname{Re}(e^{it}) = \cos t, \qquad \operatorname{Im}(e^{it}) = \sin t, \qquad |e^{it}| = \sqrt{\cos^2 t + \sin^2 t} = 1
 $$
 
-## Trigonometric Inversion Formulas
+## Trigonometric Inversion Formulas (Equations (4.8) and (4.9), page 65)
 
-Evaluating $e^{it}$ and $e^{-it}$:
+Evaluating $e^{it}$ and $e^{-it}$ gives Equations (4.8) and (4.9):
 
 $$
 \begin{aligned}

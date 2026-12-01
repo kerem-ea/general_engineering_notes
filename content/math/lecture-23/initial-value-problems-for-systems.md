@@ -10,9 +10,9 @@ tags:
 
 An initial value problem for a first-order system of differential equations specifies the values of all state variables at a common reference time $t_0$.
 
-## Definition and Problem Statement
+## Definition and Problem Statement (Definition 13.2.3, page 256)
 
-An initial value problem for a system of linear first-order differential equations has the standard form (book definition 13.2.3):
+An initial value problem for a system of linear first-order differential equations has the standard form (Definition 13.2.3):
 
 $$
 \begin{cases}
@@ -26,9 +26,9 @@ where:
 - $t_0 \in \mathbb{R}$ is the initial time (frequently $t_0 = 0$).
 - $\mathbf{x}_0 = \begin{pmatrix} x_{1,0} \\ \vdots \\ x_{n,0} \end{pmatrix} \in \mathbb{R}^n$ is the prescribed initial state vector.
 
-## Determination of Constant Coefficients
+## Determination of Constant Coefficients (Theorem 13.2.3 and Corollary 13.2.4, pages 253-255)
 
-Assume $A$ has $n$ linearly independent eigenvectors $\mathbf{v}_1, \ldots, \mathbf{v}_n$ with eigenvalues $\lambda_1, \ldots, \lambda_n$. The general solution is:
+Assume $A$ has $n$ linearly independent eigenvectors $\mathbf{v}_1, \ldots, \mathbf{v}_n$ with eigenvalues $\lambda_1, \ldots, \lambda_n$. By Corollary 13.2.4, the general solution (shifted to $t - t_0$) is:
 
 $$
 \mathbf{x}(t) = \sum_{i=1}^n c_i e^{\lambda_i (t - t_0)} \mathbf{v}_i = V \operatorname{diag}\left(e^{\lambda_1(t - t_0)}, \ldots, e^{\lambda_n(t - t_0)}\right) \mathbf{c}

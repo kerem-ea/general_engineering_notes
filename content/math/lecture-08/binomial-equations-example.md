@@ -6,11 +6,11 @@ tags:
 
 # Binomial Equations Example
 
-(book section 5.4, pages 81-82)
+(book section 5.4, pages 80-81, Example 5.4.1)
 
 ## Problem
 
-Find all roots of $Z^4 + 8 - 8\sqrt{3}i = 0$, or equivalently solve:
+By Example 5.4.1 (applying Theorem 5.4.1), find all roots of $Z^4 + 8 - 8\sqrt{3}i = 0$, or equivalently solve:
 
 $$
 z^4 = -8 + 8\sqrt{3}i

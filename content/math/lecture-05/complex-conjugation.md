@@ -8,9 +8,9 @@ tags:
 
 (book section 4.2, pages 56-59)
 
-## Definition
+## Definition (Definition 4.2.3, page 56)
 
-Let $z = a + bi$ where $z \in \mathbb{C}$. The **complex conjugate** of $z$ is defined as:
+Let $z = a + bi$ where $z \in \mathbb{C}$. By Definition 4.2.3, the **complex conjugate** of $z$ is defined as:
 
 $$
 \bar{z} = a - bi
@@ -18,9 +18,9 @@ $$
 
 The [[functions|function]] $\mathbb{C} \to \mathbb{C}$ defined by $z \mapsto \bar{z}$ is called the **complex conjugation function**. It keeps the real part $\operatorname{Re}(z)$ unchanged and flips the sign of the imaginary part $\operatorname{Im}(z)$.
 
-## Product with its Conjugate
+## Product with its Conjugate (Lemma 4.2.1 and Equation (4.1), page 56)
 
-Multiplying a complex number by its conjugate always yields a non-negative real number:
+By Lemma 4.2.1 and Equation (4.1), multiplying a complex number by its conjugate always yields a non-negative real number:
 
 $$
 z \times \bar{z} = (a + bi)(a - bi) = a^2 + b^2

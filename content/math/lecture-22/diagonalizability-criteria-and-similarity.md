@@ -12,9 +12,9 @@ A matrix is diagonalizable if and only if its underlying vector space admits a f
 
 *(For eigenspace dimensions and multiplicity definitions, see [[algebraic-and-geometric-multiplicity|Algebraic and Geometric Multiplicity]].)*
 
-## Diagonalizability Criteria
+## Diagonalizability Criteria (Definition 12.3.1, Theorem 12.3.3, Corollaries 12.3.4-12.3.5, pages 230-233)
 
-A matrix $A \in \mathbb{F}^{n \times n}$ is **diagonalizable** over field $\mathbb{F}$ if and only if both conditions hold:
+By Theorem 12.3.3 (for linear maps) and Corollary 12.3.4 (for matrices), a matrix $A \in \mathbb{F}^{n \times n}$ is **diagonalizable** (Definition 12.3.1) over field $\mathbb{F}$ if and only if both conditions hold (over $\mathbb{C}$, condition 1 holds automatically by the Fundamental Theorem of Algebra, giving Corollary 12.3.5):
 
 1. **Polynomial Splitting:** The characteristic polynomial $p_A(Z)$ splits completely into linear factors over $\mathbb{F}$:
    $$p_A(Z) = (-1)^n (Z - \lambda_1)^{m_1} \dots (Z - \lambda_r)^{m_r}, \quad \sum_{i=1}^r m_i = n$$
